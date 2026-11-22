@@ -1,0 +1,9 @@
+name: Reuthe
+language: de
+label: Reuthe <80230>
+id: 80230
+type: gemeinde
+role: gemeinde
+code: 80230
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6870

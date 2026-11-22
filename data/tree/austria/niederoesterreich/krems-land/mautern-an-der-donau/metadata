@@ -1,0 +1,9 @@
+name: Mautern an der Donau
+language: de
+label: Mautern an der Donau <31327>
+id: 31327
+type: gemeinde
+role: gemeinde
+code: 31327
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3512

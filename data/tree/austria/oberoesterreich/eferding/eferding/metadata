@@ -1,0 +1,9 @@
+name: Eferding
+language: de
+label: Eferding <40503>
+id: 40503
+type: gemeinde
+role: gemeinde
+code: 40503
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4070

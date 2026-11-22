@@ -1,0 +1,12 @@
+name: Haus
+language: de
+label: Haus <61217>
+id: 61217
+type: gemeinde
+role: gemeinde
+code: 61217
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8966
+postal: 8967
+postal: 8970
+postal: 8972

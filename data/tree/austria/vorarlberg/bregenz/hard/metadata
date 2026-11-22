@@ -1,0 +1,9 @@
+name: Hard
+language: de
+label: Hard <80215>
+id: 80215
+type: gemeinde
+role: gemeinde
+code: 80215
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6971

@@ -1,0 +1,9 @@
+name: Heimschuh
+language: de
+label: Heimschuh <61016>
+id: 61016
+type: gemeinde
+role: gemeinde
+code: 61016
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8451

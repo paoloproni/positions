@@ -1,0 +1,9 @@
+name: Miesenbach
+language: de
+label: Miesenbach <32321>
+id: 32321
+type: gemeinde
+role: gemeinde
+code: 32321
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2761

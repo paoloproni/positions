@@ -1,0 +1,9 @@
+name: Weilbach
+language: de
+label: Weilbach <41235>
+id: 41235
+type: gemeinde
+role: gemeinde
+code: 41235
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4984

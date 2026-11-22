@@ -1,0 +1,9 @@
+name: Düns
+language: de
+label: Düns <80402>
+id: 80402
+type: gemeinde
+role: gemeinde
+code: 80402
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6822

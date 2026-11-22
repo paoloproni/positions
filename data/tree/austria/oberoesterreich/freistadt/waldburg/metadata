@@ -1,0 +1,10 @@
+name: Waldburg
+language: de
+label: Waldburg <40623>
+id: 40623
+type: gemeinde
+role: gemeinde
+code: 40623
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4193
+postal: 4240

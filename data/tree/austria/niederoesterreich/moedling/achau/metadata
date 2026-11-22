@@ -1,0 +1,9 @@
+name: Achau
+language: de
+label: Achau <31701>
+id: 31701
+type: gemeinde
+role: gemeinde
+code: 31701
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2481

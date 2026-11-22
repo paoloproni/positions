@@ -1,0 +1,9 @@
+name: Straß im Attergau
+language: de
+label: Straß im Attergau <41741>
+id: 41741
+type: gemeinde
+role: gemeinde
+code: 41741
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4881

@@ -1,0 +1,9 @@
+name: Traunkirchen
+language: de
+label: Traunkirchen <40718>
+id: 40718
+type: gemeinde
+role: gemeinde
+code: 40718
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4801

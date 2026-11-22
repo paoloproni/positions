@@ -1,0 +1,9 @@
+name: Bruck an der Leitha
+language: de
+name-en: Bruck an der Leitha
+label: Bruck an der Leitha <307>
+id: 307
+type: bezirk
+role: bezirk
+code: 307
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

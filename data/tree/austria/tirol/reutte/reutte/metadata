@@ -1,0 +1,9 @@
+name: Reutte
+language: de
+label: Reutte <70828>
+id: 70828
+type: gemeinde
+role: gemeinde
+code: 70828
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6600

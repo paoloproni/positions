@@ -1,0 +1,9 @@
+name: Fritzens
+language: de
+label: Fritzens <70309>
+id: 70309
+type: gemeinde
+role: gemeinde
+code: 70309
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6122

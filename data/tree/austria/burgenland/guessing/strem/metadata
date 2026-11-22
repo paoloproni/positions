@@ -1,0 +1,9 @@
+name: Strem
+language: de
+label: Strem <10416>
+id: 10416
+type: gemeinde
+role: gemeinde
+code: 10416
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7522

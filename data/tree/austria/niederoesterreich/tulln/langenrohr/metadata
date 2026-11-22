@@ -1,0 +1,10 @@
+name: Langenrohr
+language: de
+label: Langenrohr <32119>
+id: 32119
+type: gemeinde
+role: gemeinde
+code: 32119
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3435
+postal: 3442

@@ -1,0 +1,11 @@
+name: Pregarten
+language: de
+label: Pregarten <40614>
+id: 40614
+type: gemeinde
+role: gemeinde
+code: 40614
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4224
+postal: 4230
+postal: 4292

@@ -1,0 +1,9 @@
+name: Bruck am Ziller
+language: de
+label: Bruck am Ziller <70904>
+id: 70904
+type: gemeinde
+role: gemeinde
+code: 70904
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6260

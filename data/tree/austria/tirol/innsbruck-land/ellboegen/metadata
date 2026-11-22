@@ -1,0 +1,9 @@
+name: Ellbögen
+language: de
+label: Ellbögen <70307>
+id: 70307
+type: gemeinde
+role: gemeinde
+code: 70307
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6083

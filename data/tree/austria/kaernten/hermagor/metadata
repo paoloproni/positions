@@ -1,0 +1,9 @@
+name: Hermagor
+language: de
+name-en: Hermagor
+label: Hermagor <203>
+id: 203
+type: bezirk
+role: bezirk
+code: 203
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

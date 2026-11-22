@@ -1,0 +1,9 @@
+name: St. Andrä im Lungau
+language: de
+label: St. Andrä im Lungau <50507>
+id: 50507
+type: gemeinde
+role: gemeinde
+code: 50507
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5572

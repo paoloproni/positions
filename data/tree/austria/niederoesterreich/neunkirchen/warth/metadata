@@ -1,0 +1,11 @@
+name: Warth
+language: de
+label: Warth <31843>
+id: 31843
+type: gemeinde
+role: gemeinde
+code: 31843
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2831
+postal: 2840
+postal: 2880

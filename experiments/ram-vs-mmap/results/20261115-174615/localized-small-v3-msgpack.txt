@@ -1,0 +1,2 @@
+paths: 1068, requests checked: 17088, languages: 8 header variants
+mismatches: 0

@@ -1,0 +1,12 @@
+name: Spital am Semmering
+language: de
+label: Spital am Semmering <62131>
+id: 62131
+type: gemeinde
+role: gemeinde
+code: 62131
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2680
+postal: 8680
+postal: 8684
+postal: 8685

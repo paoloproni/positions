@@ -1,0 +1,10 @@
+name: Ischgl
+language: de
+label: Ischgl <70608>
+id: 70608
+type: gemeinde
+role: gemeinde
+code: 70608
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6561
+postal: 6562

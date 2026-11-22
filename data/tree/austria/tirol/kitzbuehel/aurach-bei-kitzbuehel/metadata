@@ -1,0 +1,9 @@
+name: Aurach bei Kitzbühel
+language: de
+label: Aurach bei Kitzbühel <70401>
+id: 70401
+type: gemeinde
+role: gemeinde
+code: 70401
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6371

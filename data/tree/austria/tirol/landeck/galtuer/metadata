@@ -1,0 +1,9 @@
+name: Galtür
+language: de
+label: Galtür <70606>
+id: 70606
+type: gemeinde
+role: gemeinde
+code: 70606
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6563

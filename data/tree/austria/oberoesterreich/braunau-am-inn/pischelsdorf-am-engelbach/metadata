@@ -1,0 +1,9 @@
+name: Pischelsdorf am Engelbach
+language: de
+label: Pischelsdorf am Engelbach <40432>
+id: 40432
+type: gemeinde
+role: gemeinde
+code: 40432
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5233

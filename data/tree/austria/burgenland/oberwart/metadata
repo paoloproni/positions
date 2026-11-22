@@ -1,0 +1,9 @@
+name: Oberwart
+language: de
+name-en: Oberwart
+label: Oberwart <109>
+id: 109
+type: bezirk
+role: bezirk
+code: 109
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

@@ -1,0 +1,9 @@
+name: Dölsach
+language: de
+label: Dölsach <70707>
+id: 70707
+type: gemeinde
+role: gemeinde
+code: 70707
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9991

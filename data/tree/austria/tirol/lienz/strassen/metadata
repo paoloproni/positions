@@ -1,0 +1,9 @@
+name: Strassen
+language: de
+label: Strassen <70729>
+id: 70729
+type: gemeinde
+role: gemeinde
+code: 70729
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9918

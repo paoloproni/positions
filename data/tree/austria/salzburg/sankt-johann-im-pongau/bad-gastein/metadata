@@ -1,0 +1,10 @@
+name: Bad Gastein
+language: de
+label: Bad Gastein <50403>
+id: 50403
+type: gemeinde
+role: gemeinde
+code: 50403
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5640
+postal: 5645

@@ -1,0 +1,9 @@
+name: Sankt Johann im Pongau
+language: de
+name-en: Sankt Johann im Pongau
+label: Sankt Johann im Pongau <504>
+id: 504
+type: bezirk
+role: bezirk
+code: 504
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

@@ -1,0 +1,9 @@
+name: Hof am Leithaberge
+language: de
+label: Hof am Leithaberge <30713>
+id: 30713
+type: gemeinde
+role: gemeinde
+code: 30713
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2451

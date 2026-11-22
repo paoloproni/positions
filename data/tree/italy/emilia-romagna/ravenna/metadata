@@ -1,0 +1,7 @@
+name: Ravenna
+language: it
+id: 039
+type: provincia
+role: provincia
+code: 039
+source: ISTAT Elenco-comuni-italiani.csv (Tipologia 1, provincia)

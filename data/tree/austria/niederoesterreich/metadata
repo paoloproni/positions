@@ -1,0 +1,10 @@
+name: Niederösterreich
+language: de
+name-en: Lower Austria
+label: Niederösterreich <AT12>
+id: AT-3
+type: bundesland
+role: bundesland
+code: 3
+nuts: AT12
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv; id: Wikidata P300 (joined on NUTS AT12)

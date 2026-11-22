@@ -1,0 +1,9 @@
+name: St. Wolfgang im Salzkammergut
+language: de
+label: St. Wolfgang im Salzkammergut <40717>
+id: 40717
+type: gemeinde
+role: gemeinde
+code: 40717
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5360

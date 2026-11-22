@@ -1,0 +1,9 @@
+name: Rohr im Gebirge
+language: de
+label: Rohr im Gebirge <32324>
+id: 32324
+type: gemeinde
+role: gemeinde
+code: 32324
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2663

@@ -1,0 +1,9 @@
+name: Henndorf am Wallersee
+language: de
+label: Henndorf am Wallersee <50317>
+id: 50317
+type: gemeinde
+role: gemeinde
+code: 50317
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5302

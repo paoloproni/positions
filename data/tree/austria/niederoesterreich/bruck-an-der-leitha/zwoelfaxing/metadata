@@ -1,0 +1,9 @@
+name: Zwölfaxing
+language: de
+label: Zwölfaxing <30741>
+id: 30741
+type: gemeinde
+role: gemeinde
+code: 30741
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2322

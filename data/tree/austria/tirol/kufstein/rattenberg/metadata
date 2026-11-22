@@ -1,0 +1,9 @@
+name: Rattenberg
+language: de
+label: Rattenberg <70521>
+id: 70521
+type: gemeinde
+role: gemeinde
+code: 70521
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6240

@@ -1,0 +1,9 @@
+name: Eben im Pongau
+language: de
+label: Eben im Pongau <50406>
+id: 50406
+type: gemeinde
+role: gemeinde
+code: 50406
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5531

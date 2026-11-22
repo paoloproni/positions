@@ -1,0 +1,12 @@
+name: Spittal an der Drau
+language: de
+label: Spittal an der Drau <20635>
+id: 20635
+type: gemeinde
+role: gemeinde
+code: 20635
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9701
+postal: 9702
+postal: 9800
+postal: 9802

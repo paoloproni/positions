@@ -1,0 +1,9 @@
+name: Imst
+language: de
+label: Imst <70203>
+id: 70203
+type: gemeinde
+role: gemeinde
+code: 70203
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6460

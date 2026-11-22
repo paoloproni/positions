@@ -1,0 +1,9 @@
+name: Großgmain
+language: de
+label: Großgmain <50315>
+id: 50315
+type: gemeinde
+role: gemeinde
+code: 50315
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5084

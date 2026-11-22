@@ -1,0 +1,9 @@
+name: Scharndorf
+language: de
+label: Scharndorf <30722>
+id: 30722
+type: gemeinde
+role: gemeinde
+code: 30722
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2403

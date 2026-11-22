@@ -1,0 +1,11 @@
+name: Glanegg
+language: de
+label: Glanegg <21003>
+id: 21003
+type: gemeinde
+role: gemeinde
+code: 21003
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9555
+postal: 9556
+postal: 9560

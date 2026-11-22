@@ -1,0 +1,10 @@
+name: Frankenmarkt
+language: de
+label: Frankenmarkt <41710>
+id: 41710
+type: gemeinde
+role: gemeinde
+code: 41710
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4890
+postal: 4891

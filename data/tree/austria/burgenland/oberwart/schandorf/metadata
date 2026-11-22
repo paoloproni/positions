@@ -1,0 +1,9 @@
+name: Schandorf
+language: de
+label: Schandorf <10932>
+id: 10932
+type: gemeinde
+role: gemeinde
+code: 10932
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7472

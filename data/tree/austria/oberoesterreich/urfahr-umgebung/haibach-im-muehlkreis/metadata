@@ -1,0 +1,9 @@
+name: Haibach im Mühlkreis
+language: de
+label: Haibach im Mühlkreis <41610>
+id: 41610
+type: gemeinde
+role: gemeinde
+code: 41610
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4204

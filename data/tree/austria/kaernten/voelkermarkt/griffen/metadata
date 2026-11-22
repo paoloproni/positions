@@ -1,0 +1,9 @@
+name: Griffen
+language: de
+label: Griffen <20808>
+id: 20808
+type: gemeinde
+role: gemeinde
+code: 20808
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9112

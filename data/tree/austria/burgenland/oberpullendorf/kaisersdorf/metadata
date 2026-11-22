@@ -1,0 +1,9 @@
+name: Kaisersdorf
+language: de
+label: Kaisersdorf <10806>
+id: 10806
+type: gemeinde
+role: gemeinde
+code: 10806
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7342

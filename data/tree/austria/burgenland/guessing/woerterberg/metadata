@@ -1,0 +1,9 @@
+name: Wörterberg
+language: de
+label: Wörterberg <10419>
+id: 10419
+type: gemeinde
+role: gemeinde
+code: 10419
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8293

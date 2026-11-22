@@ -1,0 +1,10 @@
+name: Hausleiten
+language: de
+label: Hausleiten <31208>
+id: 31208
+type: gemeinde
+role: gemeinde
+code: 31208
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2000
+postal: 3464

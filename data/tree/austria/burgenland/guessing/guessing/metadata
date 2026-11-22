@@ -1,0 +1,10 @@
+name: Güssing
+language: de
+label: Güssing <10405>
+id: 10405
+type: gemeinde
+role: gemeinde
+code: 10405
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7540
+postal: 7542

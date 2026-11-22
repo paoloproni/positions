@@ -1,0 +1,10 @@
+name: Stockerau
+language: de
+label: Stockerau <31230>
+id: 31230
+type: gemeinde
+role: gemeinde
+code: 31230
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2000
+postal: 2003

@@ -1,0 +1,9 @@
+name: Ennsdorf
+language: de
+label: Ennsdorf <30508>
+id: 30508
+type: gemeinde
+role: gemeinde
+code: 30508
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4482

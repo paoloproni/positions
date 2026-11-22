@@ -1,0 +1,9 @@
+name: Ramsau im Zillertal
+language: de
+label: Ramsau im Zillertal <70922>
+id: 70922
+type: gemeinde
+role: gemeinde
+code: 70922
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6284

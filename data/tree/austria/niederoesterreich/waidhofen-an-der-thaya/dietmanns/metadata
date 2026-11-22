@@ -1,0 +1,9 @@
+name: Dietmanns
+language: de
+label: Dietmanns <32202>
+id: 32202
+type: gemeinde
+role: gemeinde
+code: 32202
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3813

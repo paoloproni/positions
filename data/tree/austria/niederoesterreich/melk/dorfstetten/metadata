@@ -1,0 +1,9 @@
+name: Dorfstetten
+language: de
+label: Dorfstetten <31506>
+id: 31506
+type: gemeinde
+role: gemeinde
+code: 31506
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4392

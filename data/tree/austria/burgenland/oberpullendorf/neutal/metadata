@@ -1,0 +1,9 @@
+name: Neutal
+language: de
+label: Neutal <10814>
+id: 10814
+type: gemeinde
+role: gemeinde
+code: 10814
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7343

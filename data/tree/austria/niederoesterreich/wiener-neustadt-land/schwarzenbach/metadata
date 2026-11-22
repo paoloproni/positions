@@ -1,0 +1,10 @@
+name: Schwarzenbach
+language: de
+label: Schwarzenbach <32326>
+id: 32326
+type: gemeinde
+role: gemeinde
+code: 32326
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2802
+postal: 2803

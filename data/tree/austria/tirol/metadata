@@ -1,0 +1,10 @@
+name: Tirol
+language: de
+name-en: Tyrol
+label: Tirol <AT33>
+id: AT-7
+type: bundesland
+role: bundesland
+code: 7
+nuts: AT33
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv; id: Wikidata P300 (joined on NUTS AT33)

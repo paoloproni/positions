@@ -1,0 +1,9 @@
+name: Iselsberg-Stronach
+language: de
+label: Iselsberg-Stronach <70711>
+id: 70711
+type: gemeinde
+role: gemeinde
+code: 70711
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9992

@@ -1,0 +1,11 @@
+name: Goldegg
+language: de
+label: Goldegg <50410>
+id: 50410
+type: gemeinde
+role: gemeinde
+code: 50410
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5621
+postal: 5622
+postal: 5651

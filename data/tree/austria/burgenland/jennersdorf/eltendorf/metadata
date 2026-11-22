@@ -1,0 +1,9 @@
+name: Eltendorf
+language: de
+label: Eltendorf <10502>
+id: 10502
+type: gemeinde
+role: gemeinde
+code: 10502
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7562

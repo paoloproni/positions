@@ -1,0 +1,9 @@
+name: Loretto
+language: de
+label: Loretto <10320>
+id: 10320
+type: gemeinde
+role: gemeinde
+code: 10320
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2443

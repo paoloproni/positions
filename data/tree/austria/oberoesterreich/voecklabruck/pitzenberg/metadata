@@ -1,0 +1,9 @@
+name: Pitzenberg
+language: de
+label: Pitzenberg <41725>
+id: 41725
+type: gemeinde
+role: gemeinde
+code: 41725
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4690

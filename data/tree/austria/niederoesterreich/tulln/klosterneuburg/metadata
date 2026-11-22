@@ -1,0 +1,13 @@
+name: Klosterneuburg
+language: de
+label: Klosterneuburg <32144>
+id: 32144
+type: gemeinde
+role: gemeinde
+code: 32144
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3400
+postal: 3402
+postal: 3404
+postal: 3420
+postal: 3421

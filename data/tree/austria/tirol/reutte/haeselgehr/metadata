@@ -1,0 +1,9 @@
+name: Häselgehr
+language: de
+label: Häselgehr <70813>
+id: 70813
+type: gemeinde
+role: gemeinde
+code: 70813
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6651

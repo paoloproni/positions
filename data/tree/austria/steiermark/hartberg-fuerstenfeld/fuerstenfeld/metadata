@@ -1,0 +1,8 @@
+name: Fürstenfeld
+language: de
+label: Fürstenfeld <62280>
+id: 62280
+type: gemeinde
+role: gemeinde
+code: 62280
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv

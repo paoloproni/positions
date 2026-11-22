@@ -1,0 +1,10 @@
+name: Bad Bleiberg
+language: de
+label: Bad Bleiberg <20705>
+id: 20705
+type: gemeinde
+role: gemeinde
+code: 20705
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9530
+postal: 9531

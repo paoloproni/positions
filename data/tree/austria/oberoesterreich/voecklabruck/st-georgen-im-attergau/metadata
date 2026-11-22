@@ -1,0 +1,9 @@
+name: St. Georgen im Attergau
+language: de
+label: St. Georgen im Attergau <41734>
+id: 41734
+type: gemeinde
+role: gemeinde
+code: 41734
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4880

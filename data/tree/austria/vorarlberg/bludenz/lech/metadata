@@ -1,0 +1,10 @@
+name: Lech
+language: de
+label: Lech <80113>
+id: 80113
+type: gemeinde
+role: gemeinde
+code: 80113
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6763
+postal: 6764

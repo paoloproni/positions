@@ -1,0 +1,9 @@
+name: Lanzendorf
+language: de
+label: Lanzendorf <30734>
+id: 30734
+type: gemeinde
+role: gemeinde
+code: 30734
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2326

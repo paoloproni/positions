@@ -1,0 +1,9 @@
+name: Petzenkirchen
+language: de
+label: Petzenkirchen <31531>
+id: 31531
+type: gemeinde
+role: gemeinde
+code: 31531
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3252

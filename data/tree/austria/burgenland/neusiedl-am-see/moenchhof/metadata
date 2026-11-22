@@ -1,0 +1,9 @@
+name: Mönchhof
+language: de
+label: Mönchhof <10712>
+id: 10712
+type: gemeinde
+role: gemeinde
+code: 10712
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7123

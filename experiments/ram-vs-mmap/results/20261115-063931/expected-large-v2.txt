@@ -1,0 +1,4 @@
+host: positions-exp-oak-msgpack-large-v2
+expected answers: 79765 (of which 10746 postal codes with several places)
+sha256 of all answers: 98c2e1c6531feb0242a4d303614adb611ff7de04904a690693304729aa18ead1
+mismatches: 0

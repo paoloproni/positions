@@ -1,0 +1,9 @@
+name: Lavant
+language: de
+label: Lavant <70714>
+id: 70714
+type: gemeinde
+role: gemeinde
+code: 70714
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9906

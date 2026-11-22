@@ -1,0 +1,9 @@
+name: Enzersfeld im Weinviertel
+language: de
+label: Enzersfeld im Weinviertel <31202>
+id: 31202
+type: gemeinde
+role: gemeinde
+code: 31202
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2202

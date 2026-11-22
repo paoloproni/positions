@@ -1,0 +1,9 @@
+name: Lermoos
+language: de
+label: Lermoos <70821>
+id: 70821
+type: gemeinde
+role: gemeinde
+code: 70821
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6631

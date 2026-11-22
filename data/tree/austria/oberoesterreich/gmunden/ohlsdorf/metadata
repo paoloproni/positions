@@ -1,0 +1,10 @@
+name: Ohlsdorf
+language: de
+label: Ohlsdorf <40713>
+id: 40713
+type: gemeinde
+role: gemeinde
+code: 40713
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4694
+postal: 4812

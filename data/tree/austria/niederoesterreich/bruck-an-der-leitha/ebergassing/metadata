@@ -1,0 +1,9 @@
+name: Ebergassing
+language: de
+label: Ebergassing <30729>
+id: 30729
+type: gemeinde
+role: gemeinde
+code: 30729
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2435

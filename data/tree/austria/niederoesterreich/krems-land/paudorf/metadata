@@ -1,0 +1,9 @@
+name: Paudorf
+language: de
+label: Paudorf <31333>
+id: 31333
+type: gemeinde
+role: gemeinde
+code: 31333
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3508

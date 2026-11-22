@@ -1,0 +1,9 @@
+name: Langen bei Bregenz
+language: de
+label: Langen bei Bregenz <80222>
+id: 80222
+type: gemeinde
+role: gemeinde
+code: 80222
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6932

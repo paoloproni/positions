@@ -1,0 +1,18 @@
+#!/bin/sh
+# Applies a data update and prints the time it started (seconds since epoch).
+# The update adds a municipality with one postal-code directory and points an
+# existing postal code to it. With REBUILD=1 it then rebuilds the data file
+# DATA_FILE with BUILD_CMD (default: the mmap index) from the changed
+# directories (written to a temporary file and renamed, so the running server
+# never sees a half-written file). With RELOAD=1 it
+# finally asks Apache for a graceful restart, which the variants that hold the
+# data in memory need to see the change.
+set -e
+. /data/$SIZE/update.env
+tree=/data/$SIZE/tree
+t0=$(date +%s.%N)
+mkdir -p "$tree$UPDATE_PROVINCE/bench-update-town/$UPDATE_CODE"
+ln -sfn "$tree$UPDATE_PROVINCE/bench-update-town" "/data/$SIZE/cap/$UPDATE_CODE"
+[ "${REBUILD:-0}" = 1 ] && "${BUILD_CMD:-positions-build-index}" "$tree" "/data/$SIZE/cap" "/data/$SIZE/${DATA_FILE:-index.bin}" 2>/dev/null
+[ "${RELOAD:-0}" = 1 ] && apache2ctl -k graceful
+echo "$t0"

@@ -1,0 +1,9 @@
+name: Wartberg an der Krems
+language: de
+label: Wartberg an der Krems <40922>
+id: 40922
+type: gemeinde
+role: gemeinde
+code: 40922
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4552

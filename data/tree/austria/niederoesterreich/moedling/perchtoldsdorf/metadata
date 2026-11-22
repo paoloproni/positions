@@ -1,0 +1,9 @@
+name: Perchtoldsdorf
+language: de
+label: Perchtoldsdorf <31719>
+id: 31719
+type: gemeinde
+role: gemeinde
+code: 31719
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2380

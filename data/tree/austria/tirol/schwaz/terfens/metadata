@@ -1,0 +1,9 @@
+name: Terfens
+language: de
+label: Terfens <70933>
+id: 70933
+type: gemeinde
+role: gemeinde
+code: 70933
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6123

@@ -1,0 +1,9 @@
+name: Jabing
+language: de
+label: Jabing <10930>
+id: 10930
+type: gemeinde
+role: gemeinde
+code: 10930
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7503

@@ -1,0 +1,11 @@
+name: Hohe Wand
+language: de
+label: Hohe Wand <32311>
+id: 32311
+type: gemeinde
+role: gemeinde
+code: 32311
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2722
+postal: 2723
+postal: 2724

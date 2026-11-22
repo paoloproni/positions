@@ -1,0 +1,10 @@
+name: Vorchdorf
+language: de
+label: Vorchdorf <40720>
+id: 40720
+type: gemeinde
+role: gemeinde
+code: 40720
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4653
+postal: 4655

@@ -1,0 +1,9 @@
+name: Grieskirchen
+language: de
+name-en: Grieskirchen
+label: Grieskirchen <408>
+id: 408
+type: bezirk
+role: bezirk
+code: 408
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

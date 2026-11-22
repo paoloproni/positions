@@ -1,0 +1,9 @@
+name: Lofer
+language: de
+label: Lofer <50610>
+id: 50610
+type: gemeinde
+role: gemeinde
+code: 50610
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5090

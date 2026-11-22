@@ -1,0 +1,10 @@
+name: Weibern
+language: de
+label: Weibern <40833>
+id: 40833
+type: gemeinde
+role: gemeinde
+code: 40833
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4675
+postal: 4680

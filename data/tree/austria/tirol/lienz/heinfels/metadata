@@ -1,0 +1,9 @@
+name: Heinfels
+language: de
+label: Heinfels <70735>
+id: 70735
+type: gemeinde
+role: gemeinde
+code: 70735
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9919

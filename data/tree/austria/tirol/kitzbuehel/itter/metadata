@@ -1,0 +1,9 @@
+name: Itter
+language: de
+label: Itter <70407>
+id: 70407
+type: gemeinde
+role: gemeinde
+code: 70407
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6305

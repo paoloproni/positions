@@ -1,0 +1,9 @@
+name: Großhöflein
+language: de
+label: Großhöflein <10303>
+id: 10303
+type: gemeinde
+role: gemeinde
+code: 10303
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7051

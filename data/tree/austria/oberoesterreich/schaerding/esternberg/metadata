@@ -1,0 +1,9 @@
+name: Esternberg
+language: de
+label: Esternberg <41409>
+id: 41409
+type: gemeinde
+role: gemeinde
+code: 41409
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4092

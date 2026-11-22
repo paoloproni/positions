@@ -1,0 +1,9 @@
+name: Traismauer
+language: de
+label: Traismauer <31943>
+id: 31943
+type: gemeinde
+role: gemeinde
+code: 31943
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3133

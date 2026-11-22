@@ -1,0 +1,9 @@
+name: Altenmarkt im Pongau
+language: de
+label: Altenmarkt im Pongau <50401>
+id: 50401
+type: gemeinde
+role: gemeinde
+code: 50401
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5541

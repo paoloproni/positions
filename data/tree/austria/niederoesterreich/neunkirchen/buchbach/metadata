@@ -1,0 +1,10 @@
+name: Buchbach
+language: de
+label: Buchbach <31806>
+id: 31806
+type: gemeinde
+role: gemeinde
+code: 31806
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2630
+postal: 2640

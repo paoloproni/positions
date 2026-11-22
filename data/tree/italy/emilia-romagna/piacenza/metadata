@@ -1,0 +1,7 @@
+name: Piacenza
+language: it
+id: 033
+type: provincia
+role: provincia
+code: 033
+source: ISTAT Elenco-comuni-italiani.csv (Tipologia 1, provincia)

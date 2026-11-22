@@ -1,0 +1,9 @@
+name: Krumbach
+language: de
+label: Krumbach <80221>
+id: 80221
+type: gemeinde
+role: gemeinde
+code: 80221
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6942

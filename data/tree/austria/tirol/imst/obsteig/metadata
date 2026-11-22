@@ -1,0 +1,9 @@
+name: Obsteig
+language: de
+label: Obsteig <70213>
+id: 70213
+type: gemeinde
+role: gemeinde
+code: 70213
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6416

@@ -1,0 +1,9 @@
+name: Stuhlfelden
+language: de
+label: Stuhlfelden <50621>
+id: 50621
+type: gemeinde
+role: gemeinde
+code: 50621
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5724

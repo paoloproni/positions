@@ -1,0 +1,9 @@
+name: Oberndorf bei Salzburg
+language: de
+label: Oberndorf bei Salzburg <50326>
+id: 50326
+type: gemeinde
+role: gemeinde
+code: 50326
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5110

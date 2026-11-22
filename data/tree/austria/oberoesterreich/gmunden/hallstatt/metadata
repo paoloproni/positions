@@ -1,0 +1,10 @@
+name: Hallstatt
+language: de
+label: Hallstatt <40709>
+id: 40709
+type: gemeinde
+role: gemeinde
+code: 40709
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4823
+postal: 4830

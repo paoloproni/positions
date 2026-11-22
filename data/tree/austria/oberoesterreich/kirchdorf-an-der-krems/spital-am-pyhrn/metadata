@@ -1,0 +1,9 @@
+name: Spital am Pyhrn
+language: de
+label: Spital am Pyhrn <40918>
+id: 40918
+type: gemeinde
+role: gemeinde
+code: 40918
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4582

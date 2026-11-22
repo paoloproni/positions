@@ -1,0 +1,9 @@
+name: Micheldorf in Oberösterreich
+language: de
+label: Micheldorf in Oberösterreich <40908>
+id: 40908
+type: gemeinde
+role: gemeinde
+code: 40908
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4563

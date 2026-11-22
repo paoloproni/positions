@@ -1,0 +1,9 @@
+name: Schwarzach
+language: de
+label: Schwarzach <80235>
+id: 80235
+type: gemeinde
+role: gemeinde
+code: 80235
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6858

@@ -1,0 +1,9 @@
+name: Palting
+language: de
+label: Palting <40429>
+id: 40429
+type: gemeinde
+role: gemeinde
+code: 40429
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5163

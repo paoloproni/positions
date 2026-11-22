@@ -1,0 +1,9 @@
+name: Imsterberg
+language: de
+label: Imsterberg <70204>
+id: 70204
+type: gemeinde
+role: gemeinde
+code: 70204
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6492

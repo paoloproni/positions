@@ -1,0 +1,9 @@
+name: Behamberg
+language: de
+label: Behamberg <30506>
+id: 30506
+type: gemeinde
+role: gemeinde
+code: 30506
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4441

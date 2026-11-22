@@ -1,0 +1,9 @@
+name: Flachau
+language: de
+label: Flachau <50408>
+id: 50408
+type: gemeinde
+role: gemeinde
+code: 50408
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5542

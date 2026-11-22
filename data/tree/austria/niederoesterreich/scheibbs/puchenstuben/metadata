@@ -1,0 +1,11 @@
+name: Puchenstuben
+language: de
+label: Puchenstuben <32007>
+id: 32007
+type: gemeinde
+role: gemeinde
+code: 32007
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3214
+postal: 3221
+postal: 3223

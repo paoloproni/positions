@@ -1,0 +1,7 @@
+name: Ferrara
+language: it
+id: 038008
+type: comune
+role: comune
+code: 038008
+source: ISTAT Elenco-comuni-italiani.csv

@@ -1,0 +1,9 @@
+name: Lauterach
+language: de
+label: Lauterach <80224>
+id: 80224
+type: gemeinde
+role: gemeinde
+code: 80224
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6923

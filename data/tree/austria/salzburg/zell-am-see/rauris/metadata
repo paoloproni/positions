@@ -1,0 +1,9 @@
+name: Rauris
+language: de
+label: Rauris <50617>
+id: 50617
+type: gemeinde
+role: gemeinde
+code: 50617
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5661

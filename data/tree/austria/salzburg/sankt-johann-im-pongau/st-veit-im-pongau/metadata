@@ -1,0 +1,9 @@
+name: St. Veit im Pongau
+language: de
+label: St. Veit im Pongau <50420>
+id: 50420
+type: gemeinde
+role: gemeinde
+code: 50420
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5621

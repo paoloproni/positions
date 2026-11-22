@@ -1,0 +1,9 @@
+name: Ringelsdorf-Niederabsdorf
+language: de
+label: Ringelsdorf-Niederabsdorf <30850>
+id: 30850
+type: gemeinde
+role: gemeinde
+code: 30850
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2272

@@ -1,0 +1,9 @@
+name: Pilgersdorf
+language: de
+label: Pilgersdorf <10817>
+id: 10817
+type: gemeinde
+role: gemeinde
+code: 10817
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7441

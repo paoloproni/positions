@@ -1,0 +1,16 @@
+name: St. Pölten
+language: de
+label: St. Pölten <30201>
+id: 30201
+type: gemeinde
+role: gemeinde
+code: 30201
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3100
+postal: 3104
+postal: 3105
+postal: 3107
+postal: 3109
+postal: 3140
+postal: 3151
+postal: 3385

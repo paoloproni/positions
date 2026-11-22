@@ -1,0 +1,9 @@
+name: Obernberg am Brenner
+language: de
+label: Obernberg am Brenner <70336>
+id: 70336
+type: gemeinde
+role: gemeinde
+code: 70336
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6157

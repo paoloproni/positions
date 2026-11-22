@@ -1,0 +1,9 @@
+name: Vandans
+language: de
+label: Vandans <80129>
+id: 80129
+type: gemeinde
+role: gemeinde
+code: 80129
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6773

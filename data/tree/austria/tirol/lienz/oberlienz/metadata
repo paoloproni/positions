@@ -1,0 +1,9 @@
+name: Oberlienz
+language: de
+label: Oberlienz <70720>
+id: 70720
+type: gemeinde
+role: gemeinde
+code: 70720
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9903

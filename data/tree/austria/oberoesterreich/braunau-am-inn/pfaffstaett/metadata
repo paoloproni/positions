@@ -1,0 +1,9 @@
+name: Pfaffstätt
+language: de
+label: Pfaffstätt <40431>
+id: 40431
+type: gemeinde
+role: gemeinde
+code: 40431
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5223

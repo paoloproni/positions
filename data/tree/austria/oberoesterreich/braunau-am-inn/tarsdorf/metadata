@@ -1,0 +1,9 @@
+name: Tarsdorf
+language: de
+label: Tarsdorf <40443>
+id: 40443
+type: gemeinde
+role: gemeinde
+code: 40443
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5121

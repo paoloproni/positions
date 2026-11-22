@@ -1,0 +1,9 @@
+name: Draßburg
+language: de
+label: Draßburg <10601>
+id: 10601
+type: gemeinde
+role: gemeinde
+code: 10601
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7021

@@ -1,0 +1,12 @@
+name: Wien 4.,Wieden
+language: de
+label: Wien 4.,Wieden <90401>
+id: 90401
+type: gemeindebezirk
+role: gemeindebezirk
+code: 90401
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 1040
+postal: 1042
+postal: 1043
+postal: 1045

@@ -1,0 +1,15 @@
+name: Hitzendorf
+language: de
+label: Hitzendorf <60665>
+id: 60665
+type: gemeinde
+role: gemeinde
+code: 60665
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8052
+postal: 8054
+postal: 8113
+postal: 8144
+postal: 8151
+postal: 8152
+postal: 8561

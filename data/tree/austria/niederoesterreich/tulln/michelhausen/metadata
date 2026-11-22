@@ -1,0 +1,11 @@
+name: Michelhausen
+language: de
+label: Michelhausen <32120>
+id: 32120
+type: gemeinde
+role: gemeinde
+code: 32120
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3441
+postal: 3451
+postal: 3452

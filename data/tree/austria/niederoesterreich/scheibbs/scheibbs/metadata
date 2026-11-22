@@ -1,0 +1,10 @@
+name: Scheibbs
+language: de
+label: Scheibbs <32013>
+id: 32013
+type: gemeinde
+role: gemeinde
+code: 32013
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3270
+postal: 3283

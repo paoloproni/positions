@@ -1,0 +1,10 @@
+name: Rudersdorf
+language: de
+label: Rudersdorf <10508>
+id: 10508
+type: gemeinde
+role: gemeinde
+code: 10508
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7564
+postal: 7571

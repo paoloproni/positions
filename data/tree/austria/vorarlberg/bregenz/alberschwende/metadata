@@ -1,0 +1,9 @@
+name: Alberschwende
+language: de
+label: Alberschwende <80201>
+id: 80201
+type: gemeinde
+role: gemeinde
+code: 80201
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6861

@@ -1,0 +1,9 @@
+name: Pama
+language: de
+label: Pama <10715>
+id: 10715
+type: gemeinde
+role: gemeinde
+code: 10715
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2422

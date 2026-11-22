@@ -1,0 +1,9 @@
+name: Inzing
+language: de
+label: Inzing <70319>
+id: 70319
+type: gemeinde
+role: gemeinde
+code: 70319
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6401

@@ -1,0 +1,7 @@
+name: Piacenza
+language: it
+id: 033032
+type: comune
+role: comune
+code: 033032
+source: ISTAT Elenco-comuni-italiani.csv

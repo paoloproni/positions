@@ -1,0 +1,9 @@
+name: Kitzbühel
+language: de
+name-en: Kitzbühel
+label: Kitzbühel <704>
+id: 704
+type: bezirk
+role: bezirk
+code: 704
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

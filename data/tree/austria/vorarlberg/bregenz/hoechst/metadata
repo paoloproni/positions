@@ -1,0 +1,9 @@
+name: Höchst
+language: de
+label: Höchst <80217>
+id: 80217
+type: gemeinde
+role: gemeinde
+code: 80217
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6973

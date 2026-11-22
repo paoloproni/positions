@@ -1,0 +1,11 @@
+name: Hohenthurn
+language: de
+label: Hohenthurn <20713>
+id: 20713
+type: gemeinde
+role: gemeinde
+code: 20713
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9601
+postal: 9602
+postal: 9613

@@ -1,0 +1,10 @@
+name: Bad Vöslau
+language: de
+label: Bad Vöslau <30603>
+id: 30603
+type: gemeinde
+role: gemeinde
+code: 30603
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2540
+postal: 2565

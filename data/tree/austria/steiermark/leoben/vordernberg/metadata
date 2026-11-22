@@ -1,0 +1,9 @@
+name: Vordernberg
+language: de
+label: Vordernberg <61118>
+id: 61118
+type: gemeinde
+role: gemeinde
+code: 61118
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8794

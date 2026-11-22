@@ -1,0 +1,9 @@
+name: St. Anton am Arlberg
+language: de
+label: St. Anton am Arlberg <70621>
+id: 70621
+type: gemeinde
+role: gemeinde
+code: 70621
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6580

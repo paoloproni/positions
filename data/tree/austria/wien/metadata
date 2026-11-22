@@ -1,0 +1,14 @@
+name: Wien
+language: de
+name-en: Vienna
+label: Wien <AT13>
+id: AT-9
+type: bundesland
+role: bundesland
+code: 9
+role: bezirk
+code: 900
+role: gemeinde
+code: 90001
+nuts: AT13
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv (bundesland, bezirk); OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv (gemeinde); id: Wikidata P300 (joined on NUTS AT13)

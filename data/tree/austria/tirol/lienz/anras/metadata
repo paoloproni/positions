@@ -1,0 +1,9 @@
+name: Anras
+language: de
+label: Anras <70704>
+id: 70704
+type: gemeinde
+role: gemeinde
+code: 70704
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9912

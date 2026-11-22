@@ -1,0 +1,9 @@
+name: Spitz
+language: de
+label: Spitz <31344>
+id: 31344
+type: gemeinde
+role: gemeinde
+code: 31344
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3620

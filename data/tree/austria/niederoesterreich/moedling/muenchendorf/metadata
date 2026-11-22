@@ -1,0 +1,9 @@
+name: Münchendorf
+language: de
+label: Münchendorf <31718>
+id: 31718
+type: gemeinde
+role: gemeinde
+code: 31718
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2482

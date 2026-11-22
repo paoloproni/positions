@@ -1,0 +1,9 @@
+name: Hofamt Priel
+language: de
+label: Hofamt Priel <31511>
+id: 31511
+type: gemeinde
+role: gemeinde
+code: 31511
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3681

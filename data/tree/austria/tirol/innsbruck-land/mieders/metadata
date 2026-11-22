@@ -1,0 +1,9 @@
+name: Mieders
+language: de
+label: Mieders <70328>
+id: 70328
+type: gemeinde
+role: gemeinde
+code: 70328
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6142

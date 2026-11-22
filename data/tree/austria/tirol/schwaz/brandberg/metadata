@@ -1,0 +1,9 @@
+name: Brandberg
+language: de
+label: Brandberg <70903>
+id: 70903
+type: gemeinde
+role: gemeinde
+code: 70903
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6290

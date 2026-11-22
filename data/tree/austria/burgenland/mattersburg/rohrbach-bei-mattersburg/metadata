@@ -1,0 +1,9 @@
+name: Rohrbach bei Mattersburg
+language: de
+label: Rohrbach bei Mattersburg <10610>
+id: 10610
+type: gemeinde
+role: gemeinde
+code: 10610
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7222

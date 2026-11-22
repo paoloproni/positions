@@ -1,0 +1,11 @@
+name: Pilsbach
+language: de
+label: Pilsbach <41724>
+id: 41724
+type: gemeinde
+role: gemeinde
+code: 41724
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4800
+postal: 4840
+postal: 4841

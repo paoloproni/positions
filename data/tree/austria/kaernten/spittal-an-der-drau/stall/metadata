@@ -1,0 +1,9 @@
+name: Stall
+language: de
+label: Stall <20636>
+id: 20636
+type: gemeinde
+role: gemeinde
+code: 20636
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9832

@@ -1,0 +1,9 @@
+name: Mallnitz
+language: de
+label: Mallnitz <20618>
+id: 20618
+type: gemeinde
+role: gemeinde
+code: 20618
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9822

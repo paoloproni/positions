@@ -1,0 +1,9 @@
+name: Übersaxen
+language: de
+label: Übersaxen <80421>
+id: 80421
+type: gemeinde
+role: gemeinde
+code: 80421
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6834

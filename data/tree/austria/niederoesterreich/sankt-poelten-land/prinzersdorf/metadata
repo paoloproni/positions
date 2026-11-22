@@ -1,0 +1,9 @@
+name: Prinzersdorf
+language: de
+label: Prinzersdorf <31932>
+id: 31932
+type: gemeinde
+role: gemeinde
+code: 31932
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3385

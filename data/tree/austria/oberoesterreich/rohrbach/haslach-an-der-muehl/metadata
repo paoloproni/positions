@@ -1,0 +1,9 @@
+name: Haslach an der Mühl
+language: de
+label: Haslach an der Mühl <41309>
+id: 41309
+type: gemeinde
+role: gemeinde
+code: 41309
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4170

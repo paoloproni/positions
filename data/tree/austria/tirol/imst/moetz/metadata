@@ -1,0 +1,9 @@
+name: Mötz
+language: de
+label: Mötz <70211>
+id: 70211
+type: gemeinde
+role: gemeinde
+code: 70211
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6423

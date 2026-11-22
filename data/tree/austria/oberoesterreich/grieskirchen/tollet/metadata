@@ -1,0 +1,11 @@
+name: Tollet
+language: de
+label: Tollet <40830>
+id: 40830
+type: gemeinde
+role: gemeinde
+code: 40830
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4710
+postal: 4712
+postal: 4715

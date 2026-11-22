@@ -1,0 +1,9 @@
+name: Inzersdorf-Getzersdorf
+language: de
+label: Inzersdorf-Getzersdorf <31913>
+id: 31913
+type: gemeinde
+role: gemeinde
+code: 31913
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3131

@@ -1,0 +1,9 @@
+name: Karlstein an der Thaya
+language: de
+label: Karlstein an der Thaya <32209>
+id: 32209
+type: gemeinde
+role: gemeinde
+code: 32209
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3822

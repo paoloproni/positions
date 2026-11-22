@@ -1,0 +1,9 @@
+name: Bad Traunstein
+language: de
+label: Bad Traunstein <32528>
+id: 32528
+type: gemeinde
+role: gemeinde
+code: 32528
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3632

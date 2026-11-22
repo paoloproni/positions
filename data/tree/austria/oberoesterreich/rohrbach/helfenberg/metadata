@@ -1,0 +1,8 @@
+name: Helfenberg
+language: de
+label: Helfenberg <41345>
+id: 41345
+type: gemeinde
+role: gemeinde
+code: 41345
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv

@@ -1,0 +1,9 @@
+name: Stumm
+language: de
+label: Stumm <70931>
+id: 70931
+type: gemeinde
+role: gemeinde
+code: 70931
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6275

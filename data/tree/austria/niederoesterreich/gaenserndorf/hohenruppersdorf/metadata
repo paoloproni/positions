@@ -1,0 +1,9 @@
+name: Hohenruppersdorf
+language: de
+label: Hohenruppersdorf <30828>
+id: 30828
+type: gemeinde
+role: gemeinde
+code: 30828
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2223

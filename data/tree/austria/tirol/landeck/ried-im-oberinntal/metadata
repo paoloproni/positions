@@ -1,0 +1,9 @@
+name: Ried im Oberinntal
+language: de
+label: Ried im Oberinntal <70620>
+id: 70620
+type: gemeinde
+role: gemeinde
+code: 70620
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6531

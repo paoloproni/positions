@@ -1,0 +1,9 @@
+name: Dorfbeuern
+language: de
+label: Dorfbeuern <50306>
+id: 50306
+type: gemeinde
+role: gemeinde
+code: 50306
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5152

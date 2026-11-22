@@ -1,0 +1,9 @@
+name: Vals
+language: de
+label: Vals <70362>
+id: 70362
+type: gemeinde
+role: gemeinde
+code: 70362
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6154

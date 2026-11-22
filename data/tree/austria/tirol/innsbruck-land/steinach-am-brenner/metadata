@@ -1,0 +1,9 @@
+name: Steinach am Brenner
+language: de
+label: Steinach am Brenner <70355>
+id: 70355
+type: gemeinde
+role: gemeinde
+code: 70355
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6150

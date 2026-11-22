@@ -1,0 +1,9 @@
+name: Bürmoos
+language: de
+label: Bürmoos <50305>
+id: 50305
+type: gemeinde
+role: gemeinde
+code: 50305
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5111

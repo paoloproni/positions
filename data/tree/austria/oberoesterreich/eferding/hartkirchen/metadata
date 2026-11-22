@@ -1,0 +1,11 @@
+name: Hartkirchen
+language: de
+label: Hartkirchen <40506>
+id: 40506
+type: gemeinde
+role: gemeinde
+code: 40506
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4070
+postal: 4074
+postal: 4081

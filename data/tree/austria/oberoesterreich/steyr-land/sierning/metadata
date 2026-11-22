@@ -1,0 +1,11 @@
+name: Sierning
+language: de
+label: Sierning <41516>
+id: 41516
+type: gemeinde
+role: gemeinde
+code: 41516
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4522
+postal: 4523
+postal: 4531

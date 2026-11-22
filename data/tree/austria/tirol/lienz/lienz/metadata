@@ -1,0 +1,9 @@
+name: Lienz
+language: de
+label: Lienz <70716>
+id: 70716
+type: gemeinde
+role: gemeinde
+code: 70716
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9900

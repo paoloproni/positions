@@ -1,0 +1,9 @@
+name: Fallbach
+language: de
+label: Fallbach <31609>
+id: 31609
+type: gemeinde
+role: gemeinde
+code: 31609
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2133

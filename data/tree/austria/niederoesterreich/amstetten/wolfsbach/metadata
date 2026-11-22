@@ -1,0 +1,9 @@
+name: Wolfsbach
+language: de
+label: Wolfsbach <30542>
+id: 30542
+type: gemeinde
+role: gemeinde
+code: 30542
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3354

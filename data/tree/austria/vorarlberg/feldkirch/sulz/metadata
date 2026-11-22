@@ -1,0 +1,9 @@
+name: Sulz
+language: de
+label: Sulz <80420>
+id: 80420
+type: gemeinde
+role: gemeinde
+code: 80420
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6832

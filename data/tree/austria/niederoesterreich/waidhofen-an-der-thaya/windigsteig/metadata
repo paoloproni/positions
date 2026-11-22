@@ -1,0 +1,10 @@
+name: Windigsteig
+language: de
+label: Windigsteig <32223>
+id: 32223
+type: gemeinde
+role: gemeinde
+code: 32223
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3841
+postal: 3900

@@ -1,0 +1,9 @@
+name: Pfaffstätten
+language: de
+label: Pfaffstätten <30625>
+id: 30625
+type: gemeinde
+role: gemeinde
+code: 30625
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2511

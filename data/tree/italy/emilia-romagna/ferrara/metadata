@@ -1,0 +1,7 @@
+name: Ferrara
+language: it
+id: 038
+type: provincia
+role: provincia
+code: 038
+source: ISTAT Elenco-comuni-italiani.csv (Tipologia 1, provincia)

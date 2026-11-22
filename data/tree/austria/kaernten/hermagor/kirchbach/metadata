@@ -1,0 +1,12 @@
+name: Kirchbach
+language: de
+label: Kirchbach <20306>
+id: 20306
+type: gemeinde
+role: gemeinde
+code: 20306
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9631
+postal: 9632
+postal: 9633
+postal: 9634

@@ -1,0 +1,10 @@
+name: Oberwaltersdorf
+language: de
+label: Oberwaltersdorf <30623>
+id: 30623
+type: gemeinde
+role: gemeinde
+code: 30623
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2500
+postal: 2522

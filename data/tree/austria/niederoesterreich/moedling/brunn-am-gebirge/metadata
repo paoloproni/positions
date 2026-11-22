@@ -1,0 +1,9 @@
+name: Brunn am Gebirge
+language: de
+label: Brunn am Gebirge <31704>
+id: 31704
+type: gemeinde
+role: gemeinde
+code: 31704
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2345

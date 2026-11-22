@@ -1,0 +1,11 @@
+name: Leonding
+language: de
+label: Leonding <41012>
+id: 41012
+type: gemeinde
+role: gemeinde
+code: 41012
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4020
+postal: 4060
+postal: 4061

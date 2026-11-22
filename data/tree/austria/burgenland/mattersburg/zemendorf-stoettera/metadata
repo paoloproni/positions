@@ -1,0 +1,9 @@
+name: Zemendorf-Stöttera
+language: de
+label: Zemendorf-Stöttera <10618>
+id: 10618
+type: gemeinde
+role: gemeinde
+code: 10618
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7023

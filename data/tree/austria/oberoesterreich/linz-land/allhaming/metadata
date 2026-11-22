@@ -1,0 +1,9 @@
+name: Allhaming
+language: de
+label: Allhaming <41001>
+id: 41001
+type: gemeinde
+role: gemeinde
+code: 41001
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4511

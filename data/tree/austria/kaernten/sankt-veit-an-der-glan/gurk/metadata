@@ -1,0 +1,11 @@
+name: Gurk
+language: de
+label: Gurk <20508>
+id: 20508
+type: gemeinde
+role: gemeinde
+code: 20508
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9341
+postal: 9342
+postal: 9344

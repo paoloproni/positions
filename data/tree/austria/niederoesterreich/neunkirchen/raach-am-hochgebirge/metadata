@@ -1,0 +1,9 @@
+name: Raach am Hochgebirge
+language: de
+label: Raach am Hochgebirge <31827>
+id: 31827
+type: gemeinde
+role: gemeinde
+code: 31827
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2640

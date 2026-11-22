@@ -1,0 +1,9 @@
+name: Tamsweg
+language: de
+label: Tamsweg <50510>
+id: 50510
+type: gemeinde
+role: gemeinde
+code: 50510
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5580

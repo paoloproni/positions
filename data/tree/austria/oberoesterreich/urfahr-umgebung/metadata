@@ -1,0 +1,9 @@
+name: Urfahr Umgebung
+language: de
+name-en: Urfahr surroundings
+label: Urfahr Umgebung <416>
+id: 416
+type: bezirk
+role: bezirk
+code: 416
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

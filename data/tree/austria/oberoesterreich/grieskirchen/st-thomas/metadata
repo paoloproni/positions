@@ -1,0 +1,9 @@
+name: St. Thomas
+language: de
+label: St. Thomas <40826>
+id: 40826
+type: gemeinde
+role: gemeinde
+code: 40826
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4732

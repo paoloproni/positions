@@ -1,0 +1,13 @@
+name: Alland
+language: de
+label: Alland <30601>
+id: 30601
+type: gemeinde
+role: gemeinde
+code: 30601
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2500
+postal: 2532
+postal: 2533
+postal: 2534
+postal: 2565

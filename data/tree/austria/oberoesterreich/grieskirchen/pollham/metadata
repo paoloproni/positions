@@ -1,0 +1,10 @@
+name: Pollham
+language: de
+label: Pollham <40821>
+id: 40821
+type: gemeinde
+role: gemeinde
+code: 40821
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4710
+postal: 4732

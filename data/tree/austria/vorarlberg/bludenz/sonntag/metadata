@@ -1,0 +1,9 @@
+name: Sonntag
+language: de
+label: Sonntag <80124>
+id: 80124
+type: gemeinde
+role: gemeinde
+code: 80124
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6731

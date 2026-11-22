@@ -1,0 +1,13 @@
+name: Wien 3.,Landstraße
+language: de
+label: Wien 3.,Landstraße <90301>
+id: 90301
+type: gemeindebezirk
+role: gemeindebezirk
+code: 90301
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 1030
+postal: 1032
+postal: 1035
+postal: 1037
+postal: 1038

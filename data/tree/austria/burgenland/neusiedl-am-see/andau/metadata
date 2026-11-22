@@ -1,0 +1,9 @@
+name: Andau
+language: de
+label: Andau <10701>
+id: 10701
+type: gemeinde
+role: gemeinde
+code: 10701
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7163

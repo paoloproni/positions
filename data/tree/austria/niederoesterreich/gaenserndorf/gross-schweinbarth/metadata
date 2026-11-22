@@ -1,0 +1,9 @@
+name: Groß-Schweinbarth
+language: de
+label: Groß-Schweinbarth <30824>
+id: 30824
+type: gemeinde
+role: gemeinde
+code: 30824
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2221

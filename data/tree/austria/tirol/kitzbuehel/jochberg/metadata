@@ -1,0 +1,9 @@
+name: Jochberg
+language: de
+label: Jochberg <70408>
+id: 70408
+type: gemeinde
+role: gemeinde
+code: 70408
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6373

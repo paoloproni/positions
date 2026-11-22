@@ -1,0 +1,9 @@
+name: Seefeld-Kadolz
+language: de
+label: Seefeld-Kadolz <31042>
+id: 31042
+type: gemeinde
+role: gemeinde
+code: 31042
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2062

@@ -1,0 +1,9 @@
+name: Sankt Veit an der Glan
+language: de
+name-en: Sankt Veit an der Glan
+label: Sankt Veit an der Glan <205>
+id: 205
+type: bezirk
+role: bezirk
+code: 205
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

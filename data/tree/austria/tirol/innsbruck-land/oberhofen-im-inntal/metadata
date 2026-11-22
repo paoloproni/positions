@@ -1,0 +1,9 @@
+name: Oberhofen im Inntal
+language: de
+label: Oberhofen im Inntal <70335>
+id: 70335
+type: gemeinde
+role: gemeinde
+code: 70335
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6406

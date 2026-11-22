@@ -1,0 +1,12 @@
+name: Tragwein
+language: de
+label: Tragwein <40620>
+id: 40620
+type: gemeinde
+role: gemeinde
+code: 40620
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4230
+postal: 4284
+postal: 4293
+postal: 4311

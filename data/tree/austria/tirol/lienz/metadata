@@ -1,0 +1,9 @@
+name: Lienz
+language: de
+name-en: Lienz
+label: Lienz <707>
+id: 707
+type: bezirk
+role: bezirk
+code: 707
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

@@ -1,0 +1,9 @@
+name: Prottes
+language: de
+label: Prottes <30848>
+id: 30848
+type: gemeinde
+role: gemeinde
+code: 30848
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2242

@@ -1,0 +1,9 @@
+name: Patsch
+language: de
+label: Patsch <70338>
+id: 70338
+type: gemeinde
+role: gemeinde
+code: 70338
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6082

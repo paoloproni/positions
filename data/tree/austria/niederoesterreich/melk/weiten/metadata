@@ -1,0 +1,9 @@
+name: Weiten
+language: de
+label: Weiten <31546>
+id: 31546
+type: gemeinde
+role: gemeinde
+code: 31546
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3653

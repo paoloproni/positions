@@ -1,0 +1,9 @@
+name: Hallein
+language: de
+name-en: Hallein
+label: Hallein <502>
+id: 502
+type: bezirk
+role: bezirk
+code: 502
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

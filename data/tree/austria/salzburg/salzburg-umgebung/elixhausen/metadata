@@ -1,0 +1,9 @@
+name: Elixhausen
+language: de
+label: Elixhausen <50308>
+id: 50308
+type: gemeinde
+role: gemeinde
+code: 50308
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5161

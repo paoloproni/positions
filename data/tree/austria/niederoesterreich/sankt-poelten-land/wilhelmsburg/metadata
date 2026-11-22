@@ -1,0 +1,9 @@
+name: Wilhelmsburg
+language: de
+label: Wilhelmsburg <31947>
+id: 31947
+type: gemeinde
+role: gemeinde
+code: 31947
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3150

@@ -1,0 +1,9 @@
+name: Raaba-Grambach
+language: de
+label: Raaba-Grambach <60667>
+id: 60667
+type: gemeinde
+role: gemeinde
+code: 60667
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8074

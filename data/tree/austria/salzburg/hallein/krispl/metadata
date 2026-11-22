@@ -1,0 +1,9 @@
+name: Krispl
+language: de
+label: Krispl <50206>
+id: 50206
+type: gemeinde
+role: gemeinde
+code: 50206
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5425

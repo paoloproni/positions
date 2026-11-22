@@ -1,0 +1,10 @@
+name: Glödnitz
+language: de
+label: Glödnitz <20506>
+id: 20506
+type: gemeinde
+role: gemeinde
+code: 20506
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9345
+postal: 9346

@@ -1,0 +1,10 @@
+name: Eugendorf
+language: de
+label: Eugendorf <50310>
+id: 50310
+type: gemeinde
+role: gemeinde
+code: 50310
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5301
+postal: 5302

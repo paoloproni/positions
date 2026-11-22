@@ -1,0 +1,9 @@
+name: Götzens
+language: de
+label: Götzens <70312>
+id: 70312
+type: gemeinde
+role: gemeinde
+code: 70312
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6091

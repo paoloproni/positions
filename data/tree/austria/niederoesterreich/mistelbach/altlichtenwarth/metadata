@@ -1,0 +1,9 @@
+name: Altlichtenwarth
+language: de
+label: Altlichtenwarth <31601>
+id: 31601
+type: gemeinde
+role: gemeinde
+code: 31601
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2144

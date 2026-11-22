@@ -1,0 +1,9 @@
+name: Niederndorferberg
+language: de
+label: Niederndorferberg <70519>
+id: 70519
+type: gemeinde
+role: gemeinde
+code: 70519
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6346

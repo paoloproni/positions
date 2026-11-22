@@ -1,0 +1,9 @@
+name: Velm-Götzendorf
+language: de
+label: Velm-Götzendorf <30859>
+id: 30859
+type: gemeinde
+role: gemeinde
+code: 30859
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2245

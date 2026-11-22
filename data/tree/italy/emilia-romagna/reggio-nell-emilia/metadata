@@ -1,0 +1,7 @@
+name: Reggio nell'Emilia
+language: it
+id: 035
+type: provincia
+role: provincia
+code: 035
+source: ISTAT Elenco-comuni-italiani.csv (Tipologia 1, provincia)

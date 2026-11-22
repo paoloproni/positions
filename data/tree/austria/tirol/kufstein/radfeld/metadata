@@ -1,0 +1,9 @@
+name: Radfeld
+language: de
+label: Radfeld <70520>
+id: 70520
+type: gemeinde
+role: gemeinde
+code: 70520
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6241

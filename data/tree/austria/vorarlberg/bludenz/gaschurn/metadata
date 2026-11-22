@@ -1,0 +1,10 @@
+name: Gaschurn
+language: de
+label: Gaschurn <80110>
+id: 80110
+type: gemeinde
+role: gemeinde
+code: 80110
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6793
+postal: 6794

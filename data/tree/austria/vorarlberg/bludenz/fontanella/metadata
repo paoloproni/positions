@@ -1,0 +1,9 @@
+name: Fontanella
+language: de
+label: Fontanella <80109>
+id: 80109
+type: gemeinde
+role: gemeinde
+code: 80109
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6733

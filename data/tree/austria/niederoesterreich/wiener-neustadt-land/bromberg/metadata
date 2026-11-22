@@ -1,0 +1,13 @@
+name: Bromberg
+language: de
+label: Bromberg <32325>
+id: 32325
+type: gemeinde
+role: gemeinde
+code: 32325
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2802
+postal: 2811
+postal: 2813
+postal: 2822
+postal: 2833

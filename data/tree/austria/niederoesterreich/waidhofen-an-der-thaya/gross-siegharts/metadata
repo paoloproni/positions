@@ -1,0 +1,9 @@
+name: Groß-Siegharts
+language: de
+label: Groß-Siegharts <32207>
+id: 32207
+type: gemeinde
+role: gemeinde
+code: 32207
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3812

@@ -1,0 +1,9 @@
+name: Hof bei Salzburg
+language: de
+label: Hof bei Salzburg <50319>
+id: 50319
+type: gemeinde
+role: gemeinde
+code: 50319
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5322

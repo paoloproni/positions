@@ -1,0 +1,9 @@
+name: Gmünd in Kärnten
+language: de
+label: Gmünd in Kärnten <20608>
+id: 20608
+type: gemeinde
+role: gemeinde
+code: 20608
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9853

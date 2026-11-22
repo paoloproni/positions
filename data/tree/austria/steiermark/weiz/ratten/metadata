@@ -1,0 +1,11 @@
+name: Ratten
+language: de
+label: Ratten <61741>
+id: 61741
+type: gemeinde
+role: gemeinde
+code: 61741
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8672
+postal: 8673
+postal: 8674

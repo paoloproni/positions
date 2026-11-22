@@ -1,0 +1,9 @@
+name: Gasen
+language: de
+label: Gasen <61711>
+id: 61711
+type: gemeinde
+role: gemeinde
+code: 61711
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8616

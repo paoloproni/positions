@@ -1,0 +1,9 @@
+name: Fieberbrunn
+language: de
+label: Fieberbrunn <70403>
+id: 70403
+type: gemeinde
+role: gemeinde
+code: 70403
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6391

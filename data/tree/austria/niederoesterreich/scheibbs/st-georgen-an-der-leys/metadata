@@ -1,0 +1,10 @@
+name: St. Georgen an der Leys
+language: de
+label: St. Georgen an der Leys <32012>
+id: 32012
+type: gemeinde
+role: gemeinde
+code: 32012
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3242
+postal: 3282

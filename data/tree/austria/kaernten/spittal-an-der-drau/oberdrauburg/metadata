@@ -1,0 +1,9 @@
+name: Oberdrauburg
+language: de
+label: Oberdrauburg <20625>
+id: 20625
+type: gemeinde
+role: gemeinde
+code: 20625
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9781

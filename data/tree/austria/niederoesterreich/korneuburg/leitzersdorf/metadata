@@ -1,0 +1,11 @@
+name: Leitzersdorf
+language: de
+label: Leitzersdorf <31215>
+id: 31215
+type: gemeinde
+role: gemeinde
+code: 31215
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2003
+postal: 2011
+postal: 2105

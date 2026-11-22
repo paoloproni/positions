@@ -1,0 +1,11 @@
+name: Wiener Neudorf
+language: de
+label: Wiener Neudorf <31725>
+id: 31725
+type: gemeinde
+role: gemeinde
+code: 31725
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2351
+postal: 2355
+postal: 2356

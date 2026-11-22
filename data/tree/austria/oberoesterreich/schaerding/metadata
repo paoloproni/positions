@@ -1,0 +1,9 @@
+name: Schärding
+language: de
+name-en: Schärding
+label: Schärding <414>
+id: 414
+type: bezirk
+role: bezirk
+code: 414
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

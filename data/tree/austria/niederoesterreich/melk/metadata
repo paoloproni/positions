@@ -1,0 +1,9 @@
+name: Melk
+language: de
+name-en: Melk
+label: Melk <315>
+id: 315
+type: bezirk
+role: bezirk
+code: 315
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

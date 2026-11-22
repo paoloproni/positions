@@ -1,0 +1,9 @@
+name: Mailberg
+language: de
+label: Mailberg <31025>
+id: 31025
+type: gemeinde
+role: gemeinde
+code: 31025
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2024

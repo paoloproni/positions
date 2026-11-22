@@ -1,0 +1,9 @@
+name: Rechnitz
+language: de
+label: Rechnitz <10919>
+id: 10919
+type: gemeinde
+role: gemeinde
+code: 10919
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7471

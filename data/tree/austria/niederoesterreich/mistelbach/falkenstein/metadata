@@ -1,0 +1,9 @@
+name: Falkenstein
+language: de
+label: Falkenstein <31608>
+id: 31608
+type: gemeinde
+role: gemeinde
+code: 31608
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2162

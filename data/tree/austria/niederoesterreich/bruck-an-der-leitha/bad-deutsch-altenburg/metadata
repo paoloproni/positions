@@ -1,0 +1,9 @@
+name: Bad Deutsch-Altenburg
+language: de
+label: Bad Deutsch-Altenburg <30702>
+id: 30702
+type: gemeinde
+role: gemeinde
+code: 30702
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2405

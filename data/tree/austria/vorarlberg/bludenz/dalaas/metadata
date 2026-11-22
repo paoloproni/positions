@@ -1,0 +1,10 @@
+name: Dalaas
+language: de
+label: Dalaas <80108>
+id: 80108
+type: gemeinde
+role: gemeinde
+code: 80108
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6752
+postal: 6764

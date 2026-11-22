@@ -1,0 +1,9 @@
+name: Marchtrenk
+language: de
+label: Marchtrenk <41812>
+id: 41812
+type: gemeinde
+role: gemeinde
+code: 41812
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4614

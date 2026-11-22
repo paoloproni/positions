@@ -1,0 +1,9 @@
+name: St. Johann in Tirol
+language: de
+label: St. Johann in Tirol <70416>
+id: 70416
+type: gemeinde
+role: gemeinde
+code: 70416
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6380

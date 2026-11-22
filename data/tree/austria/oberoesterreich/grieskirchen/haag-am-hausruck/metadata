@@ -1,0 +1,9 @@
+name: Haag am Hausruck
+language: de
+label: Haag am Hausruck <40809>
+id: 40809
+type: gemeinde
+role: gemeinde
+code: 40809
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4680

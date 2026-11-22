@@ -1,0 +1,9 @@
+name: Obertilliach
+language: de
+label: Obertilliach <70721>
+id: 70721
+type: gemeinde
+role: gemeinde
+code: 70721
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9942

@@ -1,0 +1,9 @@
+name: Meiningen
+language: de
+label: Meiningen <80413>
+id: 80413
+type: gemeinde
+role: gemeinde
+code: 80413
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6812

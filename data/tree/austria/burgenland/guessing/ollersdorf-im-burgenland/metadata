@@ -1,0 +1,9 @@
+name: Ollersdorf im Burgenland
+language: de
+label: Ollersdorf im Burgenland <10412>
+id: 10412
+type: gemeinde
+role: gemeinde
+code: 10412
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7533

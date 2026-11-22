@@ -1,0 +1,10 @@
+name: Luftenberg an der Donau
+language: de
+label: Luftenberg an der Donau <41110>
+id: 41110
+type: gemeinde
+role: gemeinde
+code: 41110
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4225
+postal: 4481

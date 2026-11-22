@@ -1,0 +1,10 @@
+name: Gitschtal
+language: de
+label: Gitschtal <20320>
+id: 20320
+type: gemeinde
+role: gemeinde
+code: 20320
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9620
+postal: 9622

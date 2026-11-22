@@ -1,0 +1,9 @@
+name: Dorf an der Pram
+language: de
+label: Dorf an der Pram <41405>
+id: 41405
+type: gemeinde
+role: gemeinde
+code: 41405
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4751

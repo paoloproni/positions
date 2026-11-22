@@ -1,0 +1,10 @@
+name: Bocksdorf
+language: de
+label: Bocksdorf <10401>
+id: 10401
+type: gemeinde
+role: gemeinde
+code: 10401
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7551
+postal: 7553

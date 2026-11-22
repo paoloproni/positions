@@ -1,0 +1,9 @@
+name: Theresienfeld
+language: de
+label: Theresienfeld <32330>
+id: 32330
+type: gemeinde
+role: gemeinde
+code: 32330
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2604

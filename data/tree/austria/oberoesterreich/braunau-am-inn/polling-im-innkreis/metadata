@@ -1,0 +1,10 @@
+name: Polling im Innkreis
+language: de
+label: Polling im Innkreis <40433>
+id: 40433
+type: gemeinde
+role: gemeinde
+code: 40433
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4943
+postal: 4951

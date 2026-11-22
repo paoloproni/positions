@@ -1,0 +1,9 @@
+name: Tarrenz
+language: de
+label: Tarrenz <70222>
+id: 70222
+type: gemeinde
+role: gemeinde
+code: 70222
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6464

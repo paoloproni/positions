@@ -1,0 +1,9 @@
+name: Jeging
+language: de
+label: Jeging <40416>
+id: 40416
+type: gemeinde
+role: gemeinde
+code: 40416
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5225

@@ -1,0 +1,9 @@
+name: Aistersheim
+language: de
+label: Aistersheim <40801>
+id: 40801
+type: gemeinde
+role: gemeinde
+code: 40801
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4676

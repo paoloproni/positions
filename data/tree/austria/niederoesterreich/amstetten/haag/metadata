@@ -1,0 +1,9 @@
+name: Haag
+language: de
+label: Haag <30514>
+id: 30514
+type: gemeinde
+role: gemeinde
+code: 30514
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3350

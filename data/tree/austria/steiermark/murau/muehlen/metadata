@@ -1,0 +1,10 @@
+name: Mühlen
+language: de
+label: Mühlen <61410>
+id: 61410
+type: gemeinde
+role: gemeinde
+code: 61410
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8820
+postal: 8822

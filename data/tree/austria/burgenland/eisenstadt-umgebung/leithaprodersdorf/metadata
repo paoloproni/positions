@@ -1,0 +1,10 @@
+name: Leithaprodersdorf
+language: de
+label: Leithaprodersdorf <10306>
+id: 10306
+type: gemeinde
+role: gemeinde
+code: 10306
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2443
+postal: 2445

@@ -1,0 +1,9 @@
+name: Trattenbach
+language: de
+label: Trattenbach <31841>
+id: 31841
+type: gemeinde
+role: gemeinde
+code: 31841
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2881

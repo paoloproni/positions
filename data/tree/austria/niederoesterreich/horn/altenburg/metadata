@@ -1,0 +1,9 @@
+name: Altenburg
+language: de
+label: Altenburg <31101>
+id: 31101
+type: gemeinde
+role: gemeinde
+code: 31101
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3591

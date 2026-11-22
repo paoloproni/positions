@@ -1,0 +1,9 @@
+name: Stinatz
+language: de
+label: Stinatz <10415>
+id: 10415
+type: gemeinde
+role: gemeinde
+code: 10415
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7552

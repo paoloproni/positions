@@ -1,0 +1,9 @@
+name: Redlham
+language: de
+label: Redlham <41730>
+id: 41730
+type: gemeinde
+role: gemeinde
+code: 41730
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4846

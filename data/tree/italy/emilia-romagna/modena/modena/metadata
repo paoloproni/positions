@@ -1,0 +1,7 @@
+name: Modena
+language: it
+id: 036023
+type: comune
+role: comune
+code: 036023
+source: ISTAT Elenco-comuni-italiani.csv

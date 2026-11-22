@@ -1,0 +1,14 @@
+name: Wieselburg-Land
+language: de
+label: Wieselburg-Land <32017>
+id: 32017
+type: gemeinde
+role: gemeinde
+code: 32017
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3250
+postal: 3251
+postal: 3252
+postal: 3281
+postal: 3371
+postal: 3373

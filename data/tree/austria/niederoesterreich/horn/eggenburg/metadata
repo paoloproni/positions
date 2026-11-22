@@ -1,0 +1,9 @@
+name: Eggenburg
+language: de
+label: Eggenburg <31105>
+id: 31105
+type: gemeinde
+role: gemeinde
+code: 31105
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3730

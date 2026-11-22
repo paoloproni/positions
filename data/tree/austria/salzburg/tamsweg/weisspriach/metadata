@@ -1,0 +1,9 @@
+name: Weißpriach
+language: de
+label: Weißpriach <50514>
+id: 50514
+type: gemeinde
+role: gemeinde
+code: 50514
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5573

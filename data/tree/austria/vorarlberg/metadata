@@ -1,0 +1,10 @@
+name: Vorarlberg
+language: de
+name-en: Vorarlberg
+label: Vorarlberg <AT34>
+id: AT-8
+type: bundesland
+role: bundesland
+code: 8
+nuts: AT34
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv; id: Wikidata P300 (joined on NUTS AT34)

@@ -1,0 +1,9 @@
+name: Niederndorf
+language: de
+label: Niederndorf <70518>
+id: 70518
+type: gemeinde
+role: gemeinde
+code: 70518
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6342

@@ -1,0 +1,9 @@
+name: Arriach
+language: de
+label: Arriach <20703>
+id: 20703
+type: gemeinde
+role: gemeinde
+code: 20703
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9543

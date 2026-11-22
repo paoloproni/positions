@@ -1,0 +1,9 @@
+name: Mellau
+language: de
+label: Mellau <80227>
+id: 80227
+type: gemeinde
+role: gemeinde
+code: 80227
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6881

@@ -1,0 +1,9 @@
+name: Auersthal
+language: de
+label: Auersthal <30804>
+id: 30804
+type: gemeinde
+role: gemeinde
+code: 30804
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2214

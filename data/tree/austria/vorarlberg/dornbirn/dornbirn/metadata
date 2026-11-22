@@ -1,0 +1,10 @@
+name: Dornbirn
+language: de
+label: Dornbirn <80301>
+id: 80301
+type: gemeinde
+role: gemeinde
+code: 80301
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6850
+postal: 6855

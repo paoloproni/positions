@@ -1,0 +1,9 @@
+name: Königstetten
+language: de
+label: Königstetten <32116>
+id: 32116
+type: gemeinde
+role: gemeinde
+code: 32116
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3433

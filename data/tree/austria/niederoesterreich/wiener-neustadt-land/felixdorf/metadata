@@ -1,0 +1,9 @@
+name: Felixdorf
+language: de
+label: Felixdorf <32307>
+id: 32307
+type: gemeinde
+role: gemeinde
+code: 32307
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2603

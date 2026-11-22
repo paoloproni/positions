@@ -1,0 +1,10 @@
+name: St. Urban
+language: de
+label: St. Urban <21008>
+id: 21008
+type: gemeinde
+role: gemeinde
+code: 21008
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9554
+postal: 9556

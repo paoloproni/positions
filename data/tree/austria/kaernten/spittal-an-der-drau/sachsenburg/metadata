@@ -1,0 +1,9 @@
+name: Sachsenburg
+language: de
+label: Sachsenburg <20633>
+id: 20633
+type: gemeinde
+role: gemeinde
+code: 20633
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9751

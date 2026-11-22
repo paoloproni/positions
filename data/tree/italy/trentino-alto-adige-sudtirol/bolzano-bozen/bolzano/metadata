@@ -1,0 +1,8 @@
+name: Bolzano
+language: it
+name-de: Bozen
+id: 021008
+type: comune
+role: comune
+code: 021008
+source: ISTAT Elenco-comuni-italiani.csv

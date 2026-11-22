@@ -1,0 +1,9 @@
+name: Weerberg
+language: de
+label: Weerberg <70938>
+id: 70938
+type: gemeinde
+role: gemeinde
+code: 70938
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6133

@@ -1,0 +1,9 @@
+name: Wiener Neustadt Land
+language: de
+name-en: Wiener Neustadt rural area
+label: Wiener Neustadt Land <323>
+id: 323
+type: bezirk
+role: bezirk
+code: 323
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

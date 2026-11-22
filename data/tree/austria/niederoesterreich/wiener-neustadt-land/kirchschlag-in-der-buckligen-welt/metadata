@@ -1,0 +1,11 @@
+name: Kirchschlag in der Buckligen Welt
+language: de
+label: Kirchschlag in der Buckligen Welt <32314>
+id: 32314
+type: gemeinde
+role: gemeinde
+code: 32314
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2812
+postal: 2853
+postal: 2860

@@ -1,0 +1,9 @@
+name: Raggal
+language: de
+label: Raggal <80118>
+id: 80118
+type: gemeinde
+role: gemeinde
+code: 80118
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6741

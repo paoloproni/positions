@@ -1,0 +1,11 @@
+name: Weng im Innkreis
+language: de
+label: Weng im Innkreis <40446>
+id: 40446
+type: gemeinde
+role: gemeinde
+code: 40446
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4950
+postal: 4952
+postal: 4961

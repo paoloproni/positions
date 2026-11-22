@@ -1,0 +1,9 @@
+name: Japons
+language: de
+label: Japons <31111>
+id: 31111
+type: gemeinde
+role: gemeinde
+code: 31111
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3763

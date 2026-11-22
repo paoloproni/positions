@@ -1,0 +1,9 @@
+name: Großkirchheim
+language: de
+label: Großkirchheim <20605>
+id: 20605
+type: gemeinde
+role: gemeinde
+code: 20605
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9843

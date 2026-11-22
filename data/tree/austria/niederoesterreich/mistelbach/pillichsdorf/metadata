@@ -1,0 +1,9 @@
+name: Pillichsdorf
+language: de
+label: Pillichsdorf <31642>
+id: 31642
+type: gemeinde
+role: gemeinde
+code: 31642
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2211

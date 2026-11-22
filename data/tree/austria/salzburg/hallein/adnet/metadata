@@ -1,0 +1,11 @@
+name: Adnet
+language: de
+label: Adnet <50202>
+id: 50202
+type: gemeinde
+role: gemeinde
+code: 50202
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5323
+postal: 5400
+postal: 5421

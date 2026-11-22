@@ -1,0 +1,9 @@
+name: Oberndorf in Tirol
+language: de
+label: Oberndorf in Tirol <70413>
+id: 70413
+type: gemeinde
+role: gemeinde
+code: 70413
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6372

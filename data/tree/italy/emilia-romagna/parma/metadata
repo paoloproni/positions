@@ -1,0 +1,7 @@
+name: Parma
+language: it
+id: 034
+type: provincia
+role: provincia
+code: 034
+source: ISTAT Elenco-comuni-italiani.csv (Tipologia 1, provincia)

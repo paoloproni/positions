@@ -1,0 +1,9 @@
+name: Wagrain
+language: de
+label: Wagrain <50423>
+id: 50423
+type: gemeinde
+role: gemeinde
+code: 50423
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5602

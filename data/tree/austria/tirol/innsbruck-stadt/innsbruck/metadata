@@ -1,0 +1,16 @@
+name: Innsbruck
+language: de
+label: Innsbruck <70101>
+id: 70101
+type: gemeinde
+role: gemeinde
+code: 70101
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6020
+postal: 6022
+postal: 6023
+postal: 6024
+postal: 6026
+postal: 6028
+postal: 6029
+postal: 6080

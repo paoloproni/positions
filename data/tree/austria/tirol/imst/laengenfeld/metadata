@@ -1,0 +1,9 @@
+name: Längenfeld
+language: de
+label: Längenfeld <70208>
+id: 70208
+type: gemeinde
+role: gemeinde
+code: 70208
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6444

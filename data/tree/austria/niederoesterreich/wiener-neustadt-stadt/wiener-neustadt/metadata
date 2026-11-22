@@ -1,0 +1,15 @@
+name: Wiener Neustadt
+language: de
+label: Wiener Neustadt <30401>
+id: 30401
+type: gemeinde
+role: gemeinde
+code: 30401
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2700
+postal: 2703
+postal: 2705
+postal: 2706
+postal: 2707
+postal: 2751
+postal: 2752

@@ -1,0 +1,9 @@
+name: Uderns
+language: de
+label: Uderns <70935>
+id: 70935
+type: gemeinde
+role: gemeinde
+code: 70935
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6271

@@ -1,0 +1,9 @@
+name: Bürg-Vöstenhof
+language: de
+label: Bürg-Vöstenhof <31842>
+id: 31842
+type: gemeinde
+role: gemeinde
+code: 31842
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2630

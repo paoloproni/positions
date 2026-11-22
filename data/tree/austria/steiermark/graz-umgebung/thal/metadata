@@ -1,0 +1,13 @@
+name: Thal
+language: de
+label: Thal <60648>
+id: 60648
+type: gemeinde
+role: gemeinde
+code: 60648
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8050
+postal: 8051
+postal: 8052
+postal: 8113
+postal: 8151

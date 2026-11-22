@@ -1,0 +1,7 @@
+name: Trentino-Alto Adige/Südtirol
+language: it
+id: IT-32
+type: regione
+role: regione
+code: 04
+source: ISTAT Elenco-comuni-italiani.csv; id: Wikidata P300 (joined on P635 = 04)

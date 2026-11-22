@@ -1,0 +1,9 @@
+name: Seeham
+language: de
+label: Seeham <50332>
+id: 50332
+type: gemeinde
+role: gemeinde
+code: 50332
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5164

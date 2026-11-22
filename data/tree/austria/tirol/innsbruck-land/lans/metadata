@@ -1,0 +1,9 @@
+name: Lans
+language: de
+label: Lans <70325>
+id: 70325
+type: gemeinde
+role: gemeinde
+code: 70325
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6072

@@ -1,0 +1,9 @@
+name: Ramingstein
+language: de
+label: Ramingstein <50506>
+id: 50506
+type: gemeinde
+role: gemeinde
+code: 50506
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5591

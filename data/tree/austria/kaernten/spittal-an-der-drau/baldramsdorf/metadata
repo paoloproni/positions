@@ -1,0 +1,10 @@
+name: Baldramsdorf
+language: de
+label: Baldramsdorf <20602>
+id: 20602
+type: gemeinde
+role: gemeinde
+code: 20602
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9800
+postal: 9805

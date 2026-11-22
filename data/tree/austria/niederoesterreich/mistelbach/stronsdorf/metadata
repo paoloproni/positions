@@ -1,0 +1,9 @@
+name: Stronsdorf
+language: de
+label: Stronsdorf <31650>
+id: 31650
+type: gemeinde
+role: gemeinde
+code: 31650
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2153

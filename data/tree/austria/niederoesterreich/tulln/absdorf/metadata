@@ -1,0 +1,9 @@
+name: Absdorf
+language: de
+label: Absdorf <32101>
+id: 32101
+type: gemeinde
+role: gemeinde
+code: 32101
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3462

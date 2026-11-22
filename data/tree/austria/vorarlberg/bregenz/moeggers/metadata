@@ -1,0 +1,10 @@
+name: Möggers
+language: de
+label: Möggers <80229>
+id: 80229
+type: gemeinde
+role: gemeinde
+code: 80229
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6900
+postal: 6912

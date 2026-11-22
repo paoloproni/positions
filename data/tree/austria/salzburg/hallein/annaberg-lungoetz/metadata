@@ -1,0 +1,10 @@
+name: Annaberg-Lungötz
+language: de
+label: Annaberg-Lungötz <50203>
+id: 50203
+type: gemeinde
+role: gemeinde
+code: 50203
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5523
+postal: 5524

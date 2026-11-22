@@ -1,0 +1,11 @@
+name: Schalchen
+language: de
+label: Schalchen <40441>
+id: 40441
+type: gemeinde
+role: gemeinde
+code: 40441
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5222
+postal: 5231
+postal: 5261

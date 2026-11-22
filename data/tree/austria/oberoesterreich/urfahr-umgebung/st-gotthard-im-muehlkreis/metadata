@@ -1,0 +1,9 @@
+name: St. Gotthard im Mühlkreis
+language: de
+label: St. Gotthard im Mühlkreis <41621>
+id: 41621
+type: gemeinde
+role: gemeinde
+code: 41621
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4112

@@ -1,0 +1,10 @@
+name: Pernitz
+language: de
+label: Pernitz <32323>
+id: 32323
+type: gemeinde
+role: gemeinde
+code: 32323
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2761
+postal: 2763

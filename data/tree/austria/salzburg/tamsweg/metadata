@@ -1,0 +1,9 @@
+name: Tamsweg
+language: de
+name-en: Tamsweg
+label: Tamsweg <505>
+id: 505
+type: bezirk
+role: bezirk
+code: 505
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

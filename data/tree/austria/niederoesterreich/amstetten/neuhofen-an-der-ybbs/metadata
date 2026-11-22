@@ -1,0 +1,9 @@
+name: Neuhofen an der Ybbs
+language: de
+label: Neuhofen an der Ybbs <30520>
+id: 30520
+type: gemeinde
+role: gemeinde
+code: 30520
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3364

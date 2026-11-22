@@ -1,0 +1,9 @@
+name: Klein-Neusiedl
+language: de
+label: Klein-Neusiedl <30733>
+id: 30733
+type: gemeinde
+role: gemeinde
+code: 30733
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2431

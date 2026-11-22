@@ -1,0 +1,11 @@
+name: Lurnfeld
+language: de
+label: Lurnfeld <20643>
+id: 20643
+type: gemeinde
+role: gemeinde
+code: 20643
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9811
+postal: 9812
+postal: 9813

@@ -1,0 +1,9 @@
+name: Rohrberg
+language: de
+label: Rohrberg <70924>
+id: 70924
+type: gemeinde
+role: gemeinde
+code: 70924
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6280

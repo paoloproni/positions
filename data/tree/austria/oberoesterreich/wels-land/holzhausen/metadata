@@ -1,0 +1,9 @@
+name: Holzhausen
+language: de
+label: Holzhausen <41809>
+id: 41809
+type: gemeinde
+role: gemeinde
+code: 41809
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4615

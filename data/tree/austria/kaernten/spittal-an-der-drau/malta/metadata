@@ -1,0 +1,10 @@
+name: Malta
+language: de
+label: Malta <20619>
+id: 20619
+type: gemeinde
+role: gemeinde
+code: 20619
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9853
+postal: 9854

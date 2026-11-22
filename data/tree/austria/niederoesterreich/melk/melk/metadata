@@ -1,0 +1,9 @@
+name: Melk
+language: de
+label: Melk <31524>
+id: 31524
+type: gemeinde
+role: gemeinde
+code: 31524
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3390

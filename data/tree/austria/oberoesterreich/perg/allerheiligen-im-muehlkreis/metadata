@@ -1,0 +1,10 @@
+name: Allerheiligen im Mühlkreis
+language: de
+label: Allerheiligen im Mühlkreis <41101>
+id: 41101
+type: gemeinde
+role: gemeinde
+code: 41101
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4284
+postal: 4320

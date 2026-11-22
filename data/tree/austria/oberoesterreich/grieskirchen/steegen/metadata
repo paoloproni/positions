@@ -1,0 +1,9 @@
+name: Steegen
+language: de
+label: Steegen <40828>
+id: 40828
+type: gemeinde
+role: gemeinde
+code: 40828
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4722

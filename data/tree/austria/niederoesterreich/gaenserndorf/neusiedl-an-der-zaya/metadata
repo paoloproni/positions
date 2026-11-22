@@ -1,0 +1,9 @@
+name: Neusiedl an der Zaya
+language: de
+label: Neusiedl an der Zaya <30841>
+id: 30841
+type: gemeinde
+role: gemeinde
+code: 30841
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2183

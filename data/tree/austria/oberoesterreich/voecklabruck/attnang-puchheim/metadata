@@ -1,0 +1,9 @@
+name: Attnang-Puchheim
+language: de
+label: Attnang-Puchheim <41703>
+id: 41703
+type: gemeinde
+role: gemeinde
+code: 41703
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4800

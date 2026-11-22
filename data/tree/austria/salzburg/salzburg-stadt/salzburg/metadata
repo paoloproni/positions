@@ -1,0 +1,16 @@
+name: Salzburg
+language: de
+label: Salzburg <50101>
+id: 50101
+type: gemeinde
+role: gemeinde
+code: 50101
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5020
+postal: 5023
+postal: 5026
+postal: 5027
+postal: 5061
+postal: 5071
+postal: 5081
+postal: 5082

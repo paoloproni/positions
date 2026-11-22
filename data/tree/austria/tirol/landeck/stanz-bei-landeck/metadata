@@ -1,0 +1,9 @@
+name: Stanz bei Landeck
+language: de
+label: Stanz bei Landeck <70626>
+id: 70626
+type: gemeinde
+role: gemeinde
+code: 70626
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6500

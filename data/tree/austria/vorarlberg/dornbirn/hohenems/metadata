@@ -1,0 +1,9 @@
+name: Hohenems
+language: de
+label: Hohenems <80302>
+id: 80302
+type: gemeinde
+role: gemeinde
+code: 80302
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6845

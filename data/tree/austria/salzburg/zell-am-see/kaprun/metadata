@@ -1,0 +1,9 @@
+name: Kaprun
+language: de
+label: Kaprun <50606>
+id: 50606
+type: gemeinde
+role: gemeinde
+code: 50606
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5710

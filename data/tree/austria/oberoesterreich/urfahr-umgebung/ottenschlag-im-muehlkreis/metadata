@@ -1,0 +1,9 @@
+name: Ottenschlag im Mühlkreis
+language: de
+label: Ottenschlag im Mühlkreis <41616>
+id: 41616
+type: gemeinde
+role: gemeinde
+code: 41616
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4204

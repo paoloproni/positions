@@ -1,0 +1,9 @@
+name: Molln
+language: de
+label: Molln <40909>
+id: 40909
+type: gemeinde
+role: gemeinde
+code: 40909
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4591

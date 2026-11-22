@@ -1,0 +1,9 @@
+name: St. Anton im Montafon
+language: de
+label: St. Anton im Montafon <80119>
+id: 80119
+type: gemeinde
+role: gemeinde
+code: 80119
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6771

@@ -1,0 +1,10 @@
+name: Bezau
+language: de
+label: Bezau <80204>
+id: 80204
+type: gemeinde
+role: gemeinde
+code: 80204
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6870
+postal: 6874

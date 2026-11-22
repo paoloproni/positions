@@ -1,0 +1,9 @@
+name: Aigen im Ennstal
+language: de
+label: Aigen im Ennstal <61203>
+id: 61203
+type: gemeinde
+role: gemeinde
+code: 61203
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8943

@@ -1,0 +1,9 @@
+name: Eisgarn
+language: de
+label: Eisgarn <30906>
+id: 30906
+type: gemeinde
+role: gemeinde
+code: 30906
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3862

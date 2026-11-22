@@ -1,0 +1,9 @@
+name: Neidling
+language: de
+label: Neidling <31925>
+id: 31925
+type: gemeinde
+role: gemeinde
+code: 31925
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3110

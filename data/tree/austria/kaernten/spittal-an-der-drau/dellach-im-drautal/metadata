@@ -1,0 +1,9 @@
+name: Dellach im Drautal
+language: de
+label: Dellach im Drautal <20604>
+id: 20604
+type: gemeinde
+role: gemeinde
+code: 20604
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9772

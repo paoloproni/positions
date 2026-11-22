@@ -1,0 +1,9 @@
+name: Gallspach
+language: de
+label: Gallspach <40805>
+id: 40805
+type: gemeinde
+role: gemeinde
+code: 40805
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4713

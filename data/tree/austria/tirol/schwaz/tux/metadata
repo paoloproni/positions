@@ -1,0 +1,10 @@
+name: Tux
+language: de
+label: Tux <70934>
+id: 70934
+type: gemeinde
+role: gemeinde
+code: 70934
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6293
+postal: 6294

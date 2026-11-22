@@ -1,0 +1,10 @@
+name: Wien 7.,Neubau
+language: de
+label: Wien 7.,Neubau <90701>
+id: 90701
+type: gemeindebezirk
+role: gemeindebezirk
+code: 90701
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 1070
+postal: 1072

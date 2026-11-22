@@ -1,0 +1,9 @@
+name: St. Lorenz
+language: de
+label: St. Lorenz <41735>
+id: 41735
+type: gemeinde
+role: gemeinde
+code: 41735
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5310

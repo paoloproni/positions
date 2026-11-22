@@ -1,0 +1,11 @@
+name: Werfen
+language: de
+label: Werfen <50424>
+id: 50424
+type: gemeinde
+role: gemeinde
+code: 50424
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5450
+postal: 5451
+postal: 5452

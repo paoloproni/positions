@@ -1,0 +1,9 @@
+name: Eferding
+language: de
+name-en: Eferding
+label: Eferding <405>
+id: 405
+type: bezirk
+role: bezirk
+code: 405
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

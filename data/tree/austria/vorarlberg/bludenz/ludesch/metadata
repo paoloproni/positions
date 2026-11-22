@@ -1,0 +1,9 @@
+name: Ludesch
+language: de
+label: Ludesch <80115>
+id: 80115
+type: gemeinde
+role: gemeinde
+code: 80115
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6713

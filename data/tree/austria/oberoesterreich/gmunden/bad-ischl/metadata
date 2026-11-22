@@ -1,0 +1,11 @@
+name: Bad Ischl
+language: de
+label: Bad Ischl <40703>
+id: 40703
+type: gemeinde
+role: gemeinde
+code: 40703
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4820
+postal: 4821
+postal: 4829

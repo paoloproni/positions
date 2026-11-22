@@ -1,0 +1,9 @@
+name: Gerlos
+language: de
+label: Gerlos <70912>
+id: 70912
+type: gemeinde
+role: gemeinde
+code: 70912
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6281

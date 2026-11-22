@@ -1,0 +1,9 @@
+name: Riedau
+language: de
+label: Riedau <41416>
+id: 41416
+type: gemeinde
+role: gemeinde
+code: 41416
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4752

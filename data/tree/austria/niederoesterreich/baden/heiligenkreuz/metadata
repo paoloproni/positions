@@ -1,0 +1,11 @@
+name: Heiligenkreuz
+language: de
+label: Heiligenkreuz <30613>
+id: 30613
+type: gemeinde
+role: gemeinde
+code: 30613
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2500
+postal: 2532
+postal: 2534

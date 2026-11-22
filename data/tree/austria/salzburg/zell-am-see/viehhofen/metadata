@@ -1,0 +1,9 @@
+name: Viehhofen
+language: de
+label: Viehhofen <50625>
+id: 50625
+type: gemeinde
+role: gemeinde
+code: 50625
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5752

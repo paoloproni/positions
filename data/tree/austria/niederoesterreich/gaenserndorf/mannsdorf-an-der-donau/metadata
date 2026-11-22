@@ -1,0 +1,9 @@
+name: Mannsdorf an der Donau
+language: de
+label: Mannsdorf an der Donau <30834>
+id: 30834
+type: gemeinde
+role: gemeinde
+code: 30834
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2304

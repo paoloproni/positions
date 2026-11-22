@@ -1,0 +1,9 @@
+name: Wolfau
+language: de
+label: Wolfau <10928>
+id: 10928
+type: gemeinde
+role: gemeinde
+code: 10928
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7412

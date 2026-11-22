@@ -1,0 +1,10 @@
+name: Kuchl
+language: de
+label: Kuchl <50207>
+id: 50207
+type: gemeinde
+role: gemeinde
+code: 50207
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5424
+postal: 5431

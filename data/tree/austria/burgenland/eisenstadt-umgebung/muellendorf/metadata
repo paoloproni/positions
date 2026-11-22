@@ -1,0 +1,9 @@
+name: Müllendorf
+language: de
+label: Müllendorf <10308>
+id: 10308
+type: gemeinde
+role: gemeinde
+code: 10308
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7052

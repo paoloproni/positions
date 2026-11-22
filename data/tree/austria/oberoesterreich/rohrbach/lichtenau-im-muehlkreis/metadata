@@ -1,0 +1,9 @@
+name: Lichtenau im Mühlkreis
+language: de
+label: Lichtenau im Mühlkreis <41319>
+id: 41319
+type: gemeinde
+role: gemeinde
+code: 41319
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4170

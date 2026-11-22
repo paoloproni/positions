@@ -1,0 +1,10 @@
+name: Kärnten
+language: de
+name-en: Carinthia
+label: Kärnten <AT21>
+id: AT-2
+type: bundesland
+role: bundesland
+code: 2
+nuts: AT21
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv; id: Wikidata P300 (joined on NUTS AT21)

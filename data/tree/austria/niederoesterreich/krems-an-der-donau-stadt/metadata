@@ -1,0 +1,9 @@
+name: Krems an der Donau (Stadt)
+language: de
+name-en: Krems an der Donau urban area
+label: Krems an der Donau (Stadt) <301>
+id: 301
+type: bezirk
+role: bezirk
+code: 301
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

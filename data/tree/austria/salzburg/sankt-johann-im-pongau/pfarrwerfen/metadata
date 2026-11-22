@@ -1,0 +1,11 @@
+name: Pfarrwerfen
+language: de
+label: Pfarrwerfen <50416>
+id: 50416
+type: gemeinde
+role: gemeinde
+code: 50416
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5450
+postal: 5452
+postal: 5500

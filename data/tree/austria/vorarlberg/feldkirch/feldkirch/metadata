@@ -1,0 +1,10 @@
+name: Feldkirch
+language: de
+label: Feldkirch <80404>
+id: 80404
+type: gemeinde
+role: gemeinde
+code: 80404
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6800
+postal: 6803

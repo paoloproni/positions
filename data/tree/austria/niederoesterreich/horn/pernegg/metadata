@@ -1,0 +1,9 @@
+name: Pernegg
+language: de
+label: Pernegg <31117>
+id: 31117
+type: gemeinde
+role: gemeinde
+code: 31117
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3753

@@ -1,0 +1,8 @@
+name: Straß in Steiermark
+language: de
+label: Straß in Steiermark <61061>
+id: 61061
+type: gemeinde
+role: gemeinde
+code: 61061
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv

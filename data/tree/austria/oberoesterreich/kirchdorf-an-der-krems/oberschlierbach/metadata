@@ -1,0 +1,9 @@
+name: Oberschlierbach
+language: de
+label: Oberschlierbach <40911>
+id: 40911
+type: gemeinde
+role: gemeinde
+code: 40911
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4554

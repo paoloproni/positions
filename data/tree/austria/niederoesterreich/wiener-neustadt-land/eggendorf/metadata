@@ -1,0 +1,12 @@
+name: Eggendorf
+language: de
+label: Eggendorf <32305>
+id: 32305
+type: gemeinde
+role: gemeinde
+code: 32305
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2492
+postal: 2493
+postal: 2601
+postal: 2604

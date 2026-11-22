@@ -1,0 +1,10 @@
+name: Friedberg
+language: de
+label: Friedberg <62211>
+id: 62211
+type: gemeinde
+role: gemeinde
+code: 62211
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8240
+postal: 8243

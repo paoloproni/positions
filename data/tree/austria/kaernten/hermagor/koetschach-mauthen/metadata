@@ -1,0 +1,12 @@
+name: Kötschach-Mauthen
+language: de
+label: Kötschach-Mauthen <20307>
+id: 20307
+type: gemeinde
+role: gemeinde
+code: 20307
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9635
+postal: 9640
+postal: 9651
+postal: 9652

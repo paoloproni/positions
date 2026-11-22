@@ -1,0 +1,25 @@
+#!/bin/sh
+# Prints the memory of the whole container, in kB, one key=value per line.
+# cgroup_*: from the container cgroup; every page is charged once, so nothing
+#   is counted twice (anon = process memory, file = page cache, slab = kernel
+#   objects such as dentries and inodes).
+# pss: sum of the proportional set size of PID 1 and all apache2 processes;
+#   a page shared by N processes counts 1/N in each.
+cg=/sys/fs/cgroup
+echo "cgroup_current=$(( $(cat $cg/memory.current) / 1024 ))"
+[ -f $cg/memory.peak ] && echo "cgroup_peak=$(( $(cat $cg/memory.peak) / 1024 ))"
+while read -r k v; do
+	case $k in
+		anon|file|slab|kernel) echo "cgroup_$k=$(( v / 1024 ))" ;;
+	esac
+done < $cg/memory.stat
+pss=0
+for d in /proc/[0-9]*; do
+	pid=${d#/proc/}
+	read -r comm < $d/comm 2>/dev/null || continue
+	[ "$pid" = 1 ] || [ "$comm" = apache2 ] || continue
+	while read -r k v u; do
+		[ "$k" = "Pss:" ] && pss=$((pss + v))
+	done < $d/smaps_rollup 2>/dev/null
+done
+echo "pss=$pss"

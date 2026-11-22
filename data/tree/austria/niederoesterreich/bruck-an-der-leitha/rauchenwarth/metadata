@@ -1,0 +1,10 @@
+name: Rauchenwarth
+language: de
+label: Rauchenwarth <30738>
+id: 30738
+type: gemeinde
+role: gemeinde
+code: 30738
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2320
+postal: 2327

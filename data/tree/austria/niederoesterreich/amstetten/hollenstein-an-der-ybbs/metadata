@@ -1,0 +1,9 @@
+name: Hollenstein an der Ybbs
+language: de
+label: Hollenstein an der Ybbs <30516>
+id: 30516
+type: gemeinde
+role: gemeinde
+code: 30516
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3343

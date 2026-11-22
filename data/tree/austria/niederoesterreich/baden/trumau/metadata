@@ -1,0 +1,9 @@
+name: Trumau
+language: de
+label: Trumau <30641>
+id: 30641
+type: gemeinde
+role: gemeinde
+code: 30641
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2521

@@ -1,0 +1,9 @@
+name: Langau
+language: de
+label: Langau <31113>
+id: 31113
+type: gemeinde
+role: gemeinde
+code: 31113
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2091

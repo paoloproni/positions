@@ -1,0 +1,11 @@
+name: Turnau
+language: de
+label: Turnau <62135>
+id: 62135
+type: gemeinde
+role: gemeinde
+code: 62135
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8624
+postal: 8625
+postal: 8636

@@ -1,0 +1,9 @@
+name: Axams
+language: de
+label: Axams <70304>
+id: 70304
+type: gemeinde
+role: gemeinde
+code: 70304
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6094

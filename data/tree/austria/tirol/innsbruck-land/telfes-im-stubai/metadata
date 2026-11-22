@@ -1,0 +1,9 @@
+name: Telfes im Stubai
+language: de
+label: Telfes im Stubai <70356>
+id: 70356
+type: gemeinde
+role: gemeinde
+code: 70356
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6165

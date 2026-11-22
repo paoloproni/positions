@@ -1,0 +1,9 @@
+name: Großmürbisch
+language: de
+label: Großmürbisch <10420>
+id: 10420
+type: gemeinde
+role: gemeinde
+code: 10420
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7540

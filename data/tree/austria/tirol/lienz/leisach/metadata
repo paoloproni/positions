@@ -1,0 +1,9 @@
+name: Leisach
+language: de
+label: Leisach <70715>
+id: 70715
+type: gemeinde
+role: gemeinde
+code: 70715
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9909

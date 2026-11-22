@@ -1,0 +1,11 @@
+name: Abtenau
+language: de
+label: Abtenau <50201>
+id: 50201
+type: gemeinde
+role: gemeinde
+code: 50201
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5441
+postal: 5442
+postal: 5524

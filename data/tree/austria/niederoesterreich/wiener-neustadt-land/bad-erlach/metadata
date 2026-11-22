@@ -1,0 +1,11 @@
+name: Bad Erlach
+language: de
+label: Bad Erlach <32306>
+id: 32306
+type: gemeinde
+role: gemeinde
+code: 32306
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2822
+postal: 2823
+postal: 2833

@@ -1,0 +1,9 @@
+name: Göttlesbrunn-Arbesthal
+language: de
+label: Göttlesbrunn-Arbesthal <30708>
+id: 30708
+type: gemeinde
+role: gemeinde
+code: 30708
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2464

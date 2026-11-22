@@ -1,0 +1,9 @@
+name: Kapelln
+language: de
+label: Kapelln <31915>
+id: 31915
+type: gemeinde
+role: gemeinde
+code: 31915
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3141

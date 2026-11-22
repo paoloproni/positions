@@ -1,0 +1,9 @@
+name: Rinn
+language: de
+label: Rinn <70345>
+id: 70345
+type: gemeinde
+role: gemeinde
+code: 70345
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6074

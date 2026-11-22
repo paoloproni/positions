@@ -1,0 +1,10 @@
+name: Gosau
+language: de
+label: Gosau <40706>
+id: 40706
+type: gemeinde
+role: gemeinde
+code: 40706
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4824
+postal: 4825

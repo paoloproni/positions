@@ -1,0 +1,9 @@
+name: Schützen am Gebirge
+language: de
+label: Schützen am Gebirge <10314>
+id: 10314
+type: gemeinde
+role: gemeinde
+code: 10314
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7081

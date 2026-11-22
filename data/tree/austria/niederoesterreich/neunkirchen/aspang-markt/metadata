@@ -1,0 +1,9 @@
+name: Aspang-Markt
+language: de
+label: Aspang-Markt <31802>
+id: 31802
+type: gemeinde
+role: gemeinde
+code: 31802
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2870

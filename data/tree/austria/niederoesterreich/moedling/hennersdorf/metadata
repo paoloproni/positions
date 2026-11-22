@@ -1,0 +1,9 @@
+name: Hennersdorf
+language: de
+label: Hennersdorf <31711>
+id: 31711
+type: gemeinde
+role: gemeinde
+code: 31711
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2332

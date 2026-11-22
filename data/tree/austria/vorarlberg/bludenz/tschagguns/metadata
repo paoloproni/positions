@@ -1,0 +1,9 @@
+name: Tschagguns
+language: de
+label: Tschagguns <80128>
+id: 80128
+type: gemeinde
+role: gemeinde
+code: 80128
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6774

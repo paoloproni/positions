@@ -1,0 +1,9 @@
+name: Wels (Stadt)
+language: de
+name-en: Wels urban area
+label: Wels (Stadt) <403>
+id: 403
+type: bezirk
+role: bezirk
+code: 403
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

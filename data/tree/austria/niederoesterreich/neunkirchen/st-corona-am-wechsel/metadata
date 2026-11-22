@@ -1,0 +1,10 @@
+name: St. Corona am Wechsel
+language: de
+label: St. Corona am Wechsel <31830>
+id: 31830
+type: gemeinde
+role: gemeinde
+code: 31830
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2870
+postal: 2880

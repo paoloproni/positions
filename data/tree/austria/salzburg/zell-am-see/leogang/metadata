@@ -1,0 +1,9 @@
+name: Leogang
+language: de
+label: Leogang <50609>
+id: 50609
+type: gemeinde
+role: gemeinde
+code: 50609
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5771

@@ -1,0 +1,9 @@
+name: Arnfels
+language: de
+label: Arnfels <61002>
+id: 61002
+type: gemeinde
+role: gemeinde
+code: 61002
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8454

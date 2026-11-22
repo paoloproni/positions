@@ -1,0 +1,10 @@
+name: Wien 8.,Josefstadt
+language: de
+label: Wien 8.,Josefstadt <90801>
+id: 90801
+type: gemeindebezirk
+role: gemeindebezirk
+code: 90801
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 1080
+postal: 1082

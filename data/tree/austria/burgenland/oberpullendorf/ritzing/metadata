@@ -1,0 +1,9 @@
+name: Ritzing
+language: de
+label: Ritzing <10820>
+id: 10820
+type: gemeinde
+role: gemeinde
+code: 10820
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7323

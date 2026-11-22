@@ -1,0 +1,10 @@
+name: Klösterle
+language: de
+label: Klösterle <80112>
+id: 80112
+type: gemeinde
+role: gemeinde
+code: 80112
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6754
+postal: 6762

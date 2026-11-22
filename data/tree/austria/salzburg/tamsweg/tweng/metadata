@@ -1,0 +1,10 @@
+name: Tweng
+language: de
+label: Tweng <50512>
+id: 50512
+type: gemeinde
+role: gemeinde
+code: 50512
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5562
+postal: 5563

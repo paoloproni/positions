@@ -1,0 +1,9 @@
+name: Alkoven
+language: de
+label: Alkoven <40501>
+id: 40501
+type: gemeinde
+role: gemeinde
+code: 40501
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4072

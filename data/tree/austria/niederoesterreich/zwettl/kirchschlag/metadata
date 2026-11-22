@@ -1,0 +1,10 @@
+name: Kirchschlag
+language: de
+label: Kirchschlag <32514>
+id: 32514
+type: gemeinde
+role: gemeinde
+code: 32514
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3631
+postal: 3664

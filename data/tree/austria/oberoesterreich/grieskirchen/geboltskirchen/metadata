@@ -1,0 +1,9 @@
+name: Geboltskirchen
+language: de
+label: Geboltskirchen <40807>
+id: 40807
+type: gemeinde
+role: gemeinde
+code: 40807
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4682

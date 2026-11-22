@@ -1,0 +1,10 @@
+name: Empersdorf
+language: de
+label: Empersdorf <61007>
+id: 61007
+type: gemeinde
+role: gemeinde
+code: 61007
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8081
+postal: 8302

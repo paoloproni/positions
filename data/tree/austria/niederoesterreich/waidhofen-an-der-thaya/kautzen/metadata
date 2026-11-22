@@ -1,0 +1,10 @@
+name: Kautzen
+language: de
+label: Kautzen <32210>
+id: 32210
+type: gemeinde
+role: gemeinde
+code: 32210
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3851
+postal: 3852

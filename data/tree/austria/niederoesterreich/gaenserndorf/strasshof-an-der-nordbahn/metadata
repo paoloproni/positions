@@ -1,0 +1,9 @@
+name: Strasshof an der Nordbahn
+language: de
+label: Strasshof an der Nordbahn <30856>
+id: 30856
+type: gemeinde
+role: gemeinde
+code: 30856
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2231

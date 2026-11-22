@@ -1,0 +1,11 @@
+name: Lannach
+language: de
+label: Lannach <60318>
+id: 60318
+type: gemeinde
+role: gemeinde
+code: 60318
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8502
+postal: 8503
+postal: 8511

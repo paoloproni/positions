@@ -1,0 +1,10 @@
+name: Telfs
+language: de
+label: Telfs <70357>
+id: 70357
+type: gemeinde
+role: gemeinde
+code: 70357
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6100
+postal: 6410

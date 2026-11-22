@@ -1,0 +1,10 @@
+name: St. Pantaleon
+language: de
+label: St. Pantaleon <40437>
+id: 40437
+type: gemeinde
+role: gemeinde
+code: 40437
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5120
+postal: 5121

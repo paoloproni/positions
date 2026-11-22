@@ -1,0 +1,9 @@
+name: Vichtenstein
+language: de
+label: Vichtenstein <41427>
+id: 41427
+type: gemeinde
+role: gemeinde
+code: 41427
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4091

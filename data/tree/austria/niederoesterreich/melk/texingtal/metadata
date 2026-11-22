@@ -1,0 +1,9 @@
+name: Texingtal
+language: de
+label: Texingtal <31551>
+id: 31551
+type: gemeinde
+role: gemeinde
+code: 31551
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3242

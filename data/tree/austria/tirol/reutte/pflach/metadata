@@ -1,0 +1,9 @@
+name: Pflach
+language: de
+label: Pflach <70826>
+id: 70826
+type: gemeinde
+role: gemeinde
+code: 70826
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6600

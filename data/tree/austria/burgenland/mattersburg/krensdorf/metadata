@@ -1,0 +1,9 @@
+name: Krensdorf
+language: de
+label: Krensdorf <10619>
+id: 10619
+type: gemeinde
+role: gemeinde
+code: 10619
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7031

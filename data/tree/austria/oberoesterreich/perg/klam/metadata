@@ -1,0 +1,9 @@
+name: Klam
+language: de
+label: Klam <41107>
+id: 41107
+type: gemeinde
+role: gemeinde
+code: 41107
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4352

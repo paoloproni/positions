@@ -1,0 +1,11 @@
+name: Leobendorf
+language: de
+label: Leobendorf <31216>
+id: 31216
+type: gemeinde
+role: gemeinde
+code: 31216
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2100
+postal: 2105
+postal: 2111

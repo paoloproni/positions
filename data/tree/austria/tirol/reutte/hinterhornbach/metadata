@@ -1,0 +1,9 @@
+name: Hinterhornbach
+language: de
+label: Hinterhornbach <70815>
+id: 70815
+type: gemeinde
+role: gemeinde
+code: 70815
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6646

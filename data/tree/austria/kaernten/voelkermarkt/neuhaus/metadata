@@ -1,0 +1,9 @@
+name: Neuhaus
+language: de
+label: Neuhaus <20810>
+id: 20810
+type: gemeinde
+role: gemeinde
+code: 20810
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9155

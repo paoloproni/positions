@@ -1,0 +1,9 @@
+name: Außervillgraten
+language: de
+label: Außervillgraten <70706>
+id: 70706
+type: gemeinde
+role: gemeinde
+code: 70706
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9931

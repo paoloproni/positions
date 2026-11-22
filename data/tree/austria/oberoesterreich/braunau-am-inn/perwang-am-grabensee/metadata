@@ -1,0 +1,9 @@
+name: Perwang am Grabensee
+language: de
+label: Perwang am Grabensee <40430>
+id: 40430
+type: gemeinde
+role: gemeinde
+code: 40430
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5166

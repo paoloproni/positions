@@ -1,0 +1,11 @@
+name: Groß Gerungs
+language: de
+label: Groß Gerungs <32508>
+id: 32508
+type: gemeinde
+role: gemeinde
+code: 32508
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3920
+postal: 3921
+postal: 3924

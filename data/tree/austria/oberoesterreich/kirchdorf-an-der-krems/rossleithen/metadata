@@ -1,0 +1,9 @@
+name: Roßleithen
+language: de
+label: Roßleithen <40915>
+id: 40915
+type: gemeinde
+role: gemeinde
+code: 40915
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4575

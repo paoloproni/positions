@@ -1,0 +1,9 @@
+name: Mattsee
+language: de
+label: Mattsee <50323>
+id: 50323
+type: gemeinde
+role: gemeinde
+code: 50323
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5163

@@ -1,0 +1,10 @@
+name: Geiersberg
+language: de
+label: Geiersberg <41206>
+id: 41206
+type: gemeinde
+role: gemeinde
+code: 41206
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4680
+postal: 4922

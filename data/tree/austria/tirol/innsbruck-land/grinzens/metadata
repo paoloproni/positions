@@ -1,0 +1,9 @@
+name: Grinzens
+language: de
+label: Grinzens <70315>
+id: 70315
+type: gemeinde
+role: gemeinde
+code: 70315
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6095

@@ -1,0 +1,9 @@
+name: Zell am Moos
+language: de
+label: Zell am Moos <41751>
+id: 41751
+type: gemeinde
+role: gemeinde
+code: 41751
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4893

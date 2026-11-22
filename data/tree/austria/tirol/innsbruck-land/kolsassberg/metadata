@@ -1,0 +1,9 @@
+name: Kolsassberg
+language: de
+label: Kolsassberg <70323>
+id: 70323
+type: gemeinde
+role: gemeinde
+code: 70323
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6115

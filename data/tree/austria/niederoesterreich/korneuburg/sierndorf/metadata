@@ -1,0 +1,10 @@
+name: Sierndorf
+language: de
+label: Sierndorf <31226>
+id: 31226
+type: gemeinde
+role: gemeinde
+code: 31226
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2000
+postal: 2011

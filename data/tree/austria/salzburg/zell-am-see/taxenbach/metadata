@@ -1,0 +1,11 @@
+name: Taxenbach
+language: de
+label: Taxenbach <50622>
+id: 50622
+type: gemeinde
+role: gemeinde
+code: 50622
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5651
+postal: 5660
+postal: 5662

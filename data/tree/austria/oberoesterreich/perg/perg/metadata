@@ -1,0 +1,9 @@
+name: Perg
+language: de
+label: Perg <41116>
+id: 41116
+type: gemeinde
+role: gemeinde
+code: 41116
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4320

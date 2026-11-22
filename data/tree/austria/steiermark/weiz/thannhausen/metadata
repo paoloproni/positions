@@ -1,0 +1,9 @@
+name: Thannhausen
+language: de
+label: Thannhausen <61751>
+id: 61751
+type: gemeinde
+role: gemeinde
+code: 61751
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8160

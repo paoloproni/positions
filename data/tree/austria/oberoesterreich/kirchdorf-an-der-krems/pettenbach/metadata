@@ -1,0 +1,9 @@
+name: Pettenbach
+language: de
+label: Pettenbach <40912>
+id: 40912
+type: gemeinde
+role: gemeinde
+code: 40912
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4643

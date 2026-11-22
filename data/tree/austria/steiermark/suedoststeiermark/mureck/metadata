@@ -1,0 +1,9 @@
+name: Mureck
+language: de
+label: Mureck <62383>
+id: 62383
+type: gemeinde
+role: gemeinde
+code: 62383
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8480

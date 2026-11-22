@@ -1,0 +1,9 @@
+name: Neukirchen am Großvenediger
+language: de
+label: Neukirchen am Großvenediger <50614>
+id: 50614
+type: gemeinde
+role: gemeinde
+code: 50614
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5741

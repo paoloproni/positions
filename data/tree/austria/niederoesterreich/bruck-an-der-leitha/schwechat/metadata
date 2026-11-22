@@ -1,0 +1,10 @@
+name: Schwechat
+language: de
+label: Schwechat <30740>
+id: 30740
+type: gemeinde
+role: gemeinde
+code: 30740
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 1300
+postal: 2320

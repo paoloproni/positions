@@ -1,0 +1,10 @@
+name: Bad Schallerbach
+language: de
+label: Bad Schallerbach <40802>
+id: 40802
+type: gemeinde
+role: gemeinde
+code: 40802
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4701
+postal: 4702

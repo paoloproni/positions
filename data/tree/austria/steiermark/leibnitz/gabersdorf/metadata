@@ -1,0 +1,9 @@
+name: Gabersdorf
+language: de
+label: Gabersdorf <61008>
+id: 61008
+type: gemeinde
+role: gemeinde
+code: 61008
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8424

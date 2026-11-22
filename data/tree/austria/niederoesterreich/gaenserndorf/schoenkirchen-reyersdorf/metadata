@@ -1,0 +1,9 @@
+name: Schönkirchen-Reyersdorf
+language: de
+label: Schönkirchen-Reyersdorf <30852>
+id: 30852
+type: gemeinde
+role: gemeinde
+code: 30852
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2241

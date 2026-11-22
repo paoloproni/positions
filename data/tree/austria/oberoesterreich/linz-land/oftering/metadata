@@ -1,0 +1,9 @@
+name: Oftering
+language: de
+label: Oftering <41016>
+id: 41016
+type: gemeinde
+role: gemeinde
+code: 41016
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4064

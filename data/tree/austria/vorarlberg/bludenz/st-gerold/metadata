@@ -1,0 +1,9 @@
+name: St. Gerold
+language: de
+label: St. Gerold <80121>
+id: 80121
+type: gemeinde
+role: gemeinde
+code: 80121
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6722

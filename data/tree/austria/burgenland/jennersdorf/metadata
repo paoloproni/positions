@@ -1,0 +1,9 @@
+name: Jennersdorf
+language: de
+name-en: Jennersdorf
+label: Jennersdorf <105>
+id: 105
+type: bezirk
+role: bezirk
+code: 105
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

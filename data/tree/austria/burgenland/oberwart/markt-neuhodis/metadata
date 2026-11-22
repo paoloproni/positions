@@ -1,0 +1,9 @@
+name: Markt Neuhodis
+language: de
+label: Markt Neuhodis <10913>
+id: 10913
+type: gemeinde
+role: gemeinde
+code: 10913
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7464

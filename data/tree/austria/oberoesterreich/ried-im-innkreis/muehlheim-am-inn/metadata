@@ -1,0 +1,9 @@
+name: Mühlheim am Inn
+language: de
+label: Mühlheim am Inn <41217>
+id: 41217
+type: gemeinde
+role: gemeinde
+code: 41217
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4961

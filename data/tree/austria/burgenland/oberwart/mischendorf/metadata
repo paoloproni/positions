@@ -1,0 +1,9 @@
+name: Mischendorf
+language: de
+label: Mischendorf <10914>
+id: 10914
+type: gemeinde
+role: gemeinde
+code: 10914
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7511

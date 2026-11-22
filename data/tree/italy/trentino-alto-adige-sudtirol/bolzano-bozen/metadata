@@ -1,0 +1,7 @@
+name: Bolzano/Bozen
+language: it
+id: 021
+type: provincia
+role: provincia
+code: 021
+source: ISTAT Elenco-comuni-italiani.csv (Tipologia 2, provincia autonoma)

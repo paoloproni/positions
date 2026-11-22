@@ -1,0 +1,9 @@
+name: Gänserndorf
+language: de
+name-en: Gänserndorf
+label: Gänserndorf <308>
+id: 308
+type: bezirk
+role: bezirk
+code: 308
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

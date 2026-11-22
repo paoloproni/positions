@@ -1,0 +1,9 @@
+name: Kaltenberg
+language: de
+label: Kaltenberg <40606>
+id: 40606
+type: gemeinde
+role: gemeinde
+code: 40606
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4273

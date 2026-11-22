@@ -1,0 +1,9 @@
+name: St. Martin am Tennengebirge
+language: de
+label: St. Martin am Tennengebirge <50419>
+id: 50419
+type: gemeinde
+role: gemeinde
+code: 50419
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5522

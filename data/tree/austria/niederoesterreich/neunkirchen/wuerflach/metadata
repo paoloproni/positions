@@ -1,0 +1,9 @@
+name: Würflach
+language: de
+label: Würflach <31847>
+id: 31847
+type: gemeinde
+role: gemeinde
+code: 31847
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2732

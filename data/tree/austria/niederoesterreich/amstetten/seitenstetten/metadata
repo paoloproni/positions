@@ -1,0 +1,9 @@
+name: Seitenstetten
+language: de
+label: Seitenstetten <30532>
+id: 30532
+type: gemeinde
+role: gemeinde
+code: 30532
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3353

@@ -1,0 +1,9 @@
+name: Haringsee
+language: de
+label: Haringsee <30825>
+id: 30825
+type: gemeinde
+role: gemeinde
+code: 30825
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2286

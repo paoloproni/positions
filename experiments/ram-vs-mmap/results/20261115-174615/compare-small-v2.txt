@@ -1,0 +1,6 @@
+requests: 19771
+servers: positions-exp-oak-disk-small-v2 positions-exp-oak-msgpack-small-v2 (baseline positions-exp-oak-disk-small-v2)
+status counts (baseline): 200=19761, 403=2, 404=6, 405=2
+baseline body bytes: 3246377
+baseline sha256 of all responses: 20dd958c8378cdb7babdd46ed1d082e843f379308429d2346d0e73179794c20e
+mismatches: 0

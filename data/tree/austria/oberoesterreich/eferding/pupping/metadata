@@ -1,0 +1,10 @@
+name: Pupping
+language: de
+label: Pupping <40509>
+id: 40509
+type: gemeinde
+role: gemeinde
+code: 40509
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4070
+postal: 4081

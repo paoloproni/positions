@@ -1,0 +1,9 @@
+name: Amlach
+language: de
+label: Amlach <70703>
+id: 70703
+type: gemeinde
+role: gemeinde
+code: 70703
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9908

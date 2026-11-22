@@ -1,0 +1,9 @@
+name: Bad Wimsbach-Neydharting
+language: de
+label: Bad Wimsbach-Neydharting <41803>
+id: 41803
+type: gemeinde
+role: gemeinde
+code: 41803
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4654

@@ -1,0 +1,9 @@
+name: Mödling
+language: de
+name-en: Mödling
+label: Mödling <317>
+id: 317
+type: bezirk
+role: bezirk
+code: 317
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

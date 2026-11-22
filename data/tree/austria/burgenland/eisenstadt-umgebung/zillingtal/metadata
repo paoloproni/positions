@@ -1,0 +1,11 @@
+name: Zillingtal
+language: de
+label: Zillingtal <10322>
+id: 10322
+type: gemeinde
+role: gemeinde
+code: 10322
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7033
+postal: 7034
+postal: 7035

@@ -1,0 +1,11 @@
+name: Heldenberg
+language: de
+label: Heldenberg <31019>
+id: 31019
+type: gemeinde
+role: gemeinde
+code: 31019
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3701
+postal: 3704
+postal: 3710

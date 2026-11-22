@@ -1,0 +1,9 @@
+name: Rietz
+language: de
+label: Rietz <70215>
+id: 70215
+type: gemeinde
+role: gemeinde
+code: 70215
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6421

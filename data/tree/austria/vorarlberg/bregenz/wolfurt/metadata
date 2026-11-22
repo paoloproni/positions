@@ -1,0 +1,9 @@
+name: Wolfurt
+language: de
+label: Wolfurt <80240>
+id: 80240
+type: gemeinde
+role: gemeinde
+code: 80240
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6922

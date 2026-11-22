@@ -1,0 +1,11 @@
+name: Hollenthon
+language: de
+label: Hollenthon <32312>
+id: 32312
+type: gemeinde
+role: gemeinde
+code: 32312
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2812
+postal: 2813
+postal: 2833

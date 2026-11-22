@@ -1,0 +1,9 @@
+name: Gröbming
+language: de
+label: Gröbming <61213>
+id: 61213
+type: gemeinde
+role: gemeinde
+code: 61213
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8962

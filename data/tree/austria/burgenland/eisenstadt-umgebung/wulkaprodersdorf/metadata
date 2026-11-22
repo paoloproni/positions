@@ -1,0 +1,9 @@
+name: Wulkaprodersdorf
+language: de
+label: Wulkaprodersdorf <10319>
+id: 10319
+type: gemeinde
+role: gemeinde
+code: 10319
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7041

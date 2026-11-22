@@ -1,0 +1,9 @@
+name: Wiener Neustadt (Stadt)
+language: de
+name-en: Wiener Neustadt urban area
+label: Wiener Neustadt (Stadt) <304>
+id: 304
+type: bezirk
+role: bezirk
+code: 304
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

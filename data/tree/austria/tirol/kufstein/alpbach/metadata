@@ -1,0 +1,9 @@
+name: Alpbach
+language: de
+label: Alpbach <70501>
+id: 70501
+type: gemeinde
+role: gemeinde
+code: 70501
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6236

@@ -1,0 +1,9 @@
+name: Wenns
+language: de
+label: Wenns <70224>
+id: 70224
+type: gemeinde
+role: gemeinde
+code: 70224
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6473

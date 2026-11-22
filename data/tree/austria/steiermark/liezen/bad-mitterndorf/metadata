@@ -1,0 +1,11 @@
+name: Bad Mitterndorf
+language: de
+label: Bad Mitterndorf <61255>
+id: 61255
+type: gemeinde
+role: gemeinde
+code: 61255
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8982
+postal: 8983
+postal: 8984

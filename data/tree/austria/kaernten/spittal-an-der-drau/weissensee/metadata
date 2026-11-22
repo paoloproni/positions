@@ -1,0 +1,9 @@
+name: Weißensee
+language: de
+label: Weißensee <20639>
+id: 20639
+type: gemeinde
+role: gemeinde
+code: 20639
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9762

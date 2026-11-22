@@ -1,0 +1,9 @@
+name: Gaubitsch
+language: de
+label: Gaubitsch <31611>
+id: 31611
+type: gemeinde
+role: gemeinde
+code: 31611
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2154

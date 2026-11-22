@@ -1,0 +1,11 @@
+name: Markt Piesting
+language: de
+label: Markt Piesting <32319>
+id: 32319
+type: gemeinde
+role: gemeinde
+code: 32319
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2721
+postal: 2724
+postal: 2753

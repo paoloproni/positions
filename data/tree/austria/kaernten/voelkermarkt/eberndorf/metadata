@@ -1,0 +1,10 @@
+name: Eberndorf
+language: de
+label: Eberndorf <20803>
+id: 20803
+type: gemeinde
+role: gemeinde
+code: 20803
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9125
+postal: 9141

@@ -1,0 +1,9 @@
+name: St. Florian
+language: de
+label: St. Florian <41013>
+id: 41013
+type: gemeinde
+role: gemeinde
+code: 41013
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4490

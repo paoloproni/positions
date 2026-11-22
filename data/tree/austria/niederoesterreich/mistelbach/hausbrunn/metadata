@@ -1,0 +1,9 @@
+name: Hausbrunn
+language: de
+label: Hausbrunn <31620>
+id: 31620
+type: gemeinde
+role: gemeinde
+code: 31620
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2145

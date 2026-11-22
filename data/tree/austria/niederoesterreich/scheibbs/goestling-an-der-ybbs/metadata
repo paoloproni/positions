@@ -1,0 +1,9 @@
+name: Göstling an der Ybbs
+language: de
+label: Göstling an der Ybbs <32002>
+id: 32002
+type: gemeinde
+role: gemeinde
+code: 32002
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3345

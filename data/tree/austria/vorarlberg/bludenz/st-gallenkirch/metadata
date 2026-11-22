@@ -1,0 +1,10 @@
+name: St. Gallenkirch
+language: de
+label: St. Gallenkirch <80120>
+id: 80120
+type: gemeinde
+role: gemeinde
+code: 80120
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6787
+postal: 6791

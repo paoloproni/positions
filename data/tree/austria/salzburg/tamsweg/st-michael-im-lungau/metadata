@@ -1,0 +1,9 @@
+name: St. Michael im Lungau
+language: de
+label: St. Michael im Lungau <50509>
+id: 50509
+type: gemeinde
+role: gemeinde
+code: 50509
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5582

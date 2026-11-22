@@ -1,0 +1,9 @@
+name: St. Koloman
+language: de
+label: St. Koloman <50211>
+id: 50211
+type: gemeinde
+role: gemeinde
+code: 50211
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5423

@@ -1,0 +1,9 @@
+name: Altach
+language: de
+label: Altach <80401>
+id: 80401
+type: gemeinde
+role: gemeinde
+code: 80401
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6844

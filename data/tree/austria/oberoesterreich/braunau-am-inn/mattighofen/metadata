@@ -1,0 +1,9 @@
+name: Mattighofen
+language: de
+label: Mattighofen <40421>
+id: 40421
+type: gemeinde
+role: gemeinde
+code: 40421
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5230

@@ -1,0 +1,9 @@
+name: Rabensburg
+language: de
+label: Rabensburg <31645>
+id: 31645
+type: gemeinde
+role: gemeinde
+code: 31645
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2274

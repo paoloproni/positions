@@ -1,0 +1,9 @@
+name: Niederneukirchen
+language: de
+label: Niederneukirchen <41015>
+id: 41015
+type: gemeinde
+role: gemeinde
+code: 41015
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4491

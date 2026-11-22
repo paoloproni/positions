@@ -1,0 +1,9 @@
+name: Lenzing an der Ager
+language: de
+label: Lenzing an der Ager <41713>
+id: 41713
+type: gemeinde
+role: gemeinde
+code: 41713
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4860

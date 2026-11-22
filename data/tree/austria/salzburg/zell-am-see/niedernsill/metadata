@@ -1,0 +1,9 @@
+name: Niedernsill
+language: de
+label: Niedernsill <50615>
+id: 50615
+type: gemeinde
+role: gemeinde
+code: 50615
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5722

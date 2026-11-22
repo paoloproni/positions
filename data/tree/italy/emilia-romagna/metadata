@@ -1,0 +1,7 @@
+name: Emilia-Romagna
+language: it
+id: IT-45
+type: regione
+role: regione
+code: 08
+source: ISTAT Elenco-comuni-italiani.csv; id: Wikidata P300 (joined on P635 = 08)

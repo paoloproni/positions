@@ -1,0 +1,9 @@
+name: Herrnbaumgarten
+language: de
+label: Herrnbaumgarten <31621>
+id: 31621
+type: gemeinde
+role: gemeinde
+code: 31621
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2171

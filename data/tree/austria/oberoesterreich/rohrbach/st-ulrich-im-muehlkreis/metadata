@@ -1,0 +1,9 @@
+name: St. Ulrich im Mühlkreis
+language: de
+label: St. Ulrich im Mühlkreis <41336>
+id: 41336
+type: gemeinde
+role: gemeinde
+code: 41336
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4116

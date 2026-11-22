@@ -1,0 +1,9 @@
+name: Seefeld in Tirol
+language: de
+label: Seefeld in Tirol <70351>
+id: 70351
+type: gemeinde
+role: gemeinde
+code: 70351
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6100

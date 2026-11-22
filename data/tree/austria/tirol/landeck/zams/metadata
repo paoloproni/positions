@@ -1,0 +1,9 @@
+name: Zams
+language: de
+label: Zams <70630>
+id: 70630
+type: gemeinde
+role: gemeinde
+code: 70630
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6511

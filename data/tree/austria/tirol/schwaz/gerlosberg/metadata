@@ -1,0 +1,9 @@
+name: Gerlosberg
+language: de
+label: Gerlosberg <70913>
+id: 70913
+type: gemeinde
+role: gemeinde
+code: 70913
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6280

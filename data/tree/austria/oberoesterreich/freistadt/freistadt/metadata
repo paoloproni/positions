@@ -1,0 +1,9 @@
+name: Freistadt
+language: de
+label: Freistadt <40601>
+id: 40601
+type: gemeinde
+role: gemeinde
+code: 40601
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4240

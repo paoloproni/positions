@@ -1,0 +1,9 @@
+name: Graz (Stadt)
+language: de
+name-en: Graz urban area
+label: Graz (Stadt) <601>
+id: 601
+type: bezirk
+role: bezirk
+code: 601
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

@@ -1,0 +1,9 @@
+name: Baumkirchen
+language: de
+label: Baumkirchen <70305>
+id: 70305
+type: gemeinde
+role: gemeinde
+code: 70305
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6121

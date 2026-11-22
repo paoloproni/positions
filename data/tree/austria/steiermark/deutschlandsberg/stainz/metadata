@@ -1,0 +1,14 @@
+name: Stainz
+language: de
+label: Stainz <60350>
+id: 60350
+type: gemeinde
+role: gemeinde
+code: 60350
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8503
+postal: 8504
+postal: 8510
+postal: 8511
+postal: 8522
+postal: 8524

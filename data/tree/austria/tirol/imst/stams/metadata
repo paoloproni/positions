@@ -1,0 +1,10 @@
+name: Stams
+language: de
+label: Stams <70221>
+id: 70221
+type: gemeinde
+role: gemeinde
+code: 70221
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6182
+postal: 6422

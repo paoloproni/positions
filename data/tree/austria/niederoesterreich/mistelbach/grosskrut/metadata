@@ -1,0 +1,9 @@
+name: Großkrut
+language: de
+label: Großkrut <31617>
+id: 31617
+type: gemeinde
+role: gemeinde
+code: 31617
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2143

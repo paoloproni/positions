@@ -1,0 +1,10 @@
+name: Wallern im Burgenland
+language: de
+label: Wallern im Burgenland <10721>
+id: 10721
+type: gemeinde
+role: gemeinde
+code: 10721
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7151
+postal: 7152

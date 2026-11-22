@@ -1,0 +1,9 @@
+name: Götzis
+language: de
+label: Götzis <80408>
+id: 80408
+type: gemeinde
+role: gemeinde
+code: 80408
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6840

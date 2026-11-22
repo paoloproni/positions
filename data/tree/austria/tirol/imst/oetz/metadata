@@ -1,0 +1,9 @@
+name: Oetz
+language: de
+label: Oetz <70214>
+id: 70214
+type: gemeinde
+role: gemeinde
+code: 70214
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6433

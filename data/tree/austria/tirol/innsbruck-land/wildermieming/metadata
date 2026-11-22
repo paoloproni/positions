@@ -1,0 +1,9 @@
+name: Wildermieming
+language: de
+label: Wildermieming <70368>
+id: 70368
+type: gemeinde
+role: gemeinde
+code: 70368
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6413

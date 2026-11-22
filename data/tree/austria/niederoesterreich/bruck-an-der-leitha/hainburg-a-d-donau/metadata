@@ -1,0 +1,9 @@
+name: Hainburg a.d. Donau
+language: de
+label: Hainburg a.d. Donau <30710>
+id: 30710
+type: gemeinde
+role: gemeinde
+code: 30710
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2410

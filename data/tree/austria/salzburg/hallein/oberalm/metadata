@@ -1,0 +1,10 @@
+name: Oberalm
+language: de
+label: Oberalm <50208>
+id: 50208
+type: gemeinde
+role: gemeinde
+code: 50208
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5400
+postal: 5411

@@ -1,0 +1,9 @@
+name: Ainet
+language: de
+label: Ainet <70702>
+id: 70702
+type: gemeinde
+role: gemeinde
+code: 70702
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9951

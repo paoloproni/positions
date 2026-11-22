@@ -1,0 +1,9 @@
+name: Moosdorf
+language: de
+label: Moosdorf <40425>
+id: 40425
+type: gemeinde
+role: gemeinde
+code: 40425
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5141

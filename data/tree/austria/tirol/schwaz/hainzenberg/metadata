@@ -1,0 +1,9 @@
+name: Hainzenberg
+language: de
+label: Hainzenberg <70914>
+id: 70914
+type: gemeinde
+role: gemeinde
+code: 70914
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6278

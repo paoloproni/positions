@@ -1,0 +1,9 @@
+name: Gmünd
+language: de
+name-en: Gmünd
+label: Gmünd <309>
+id: 309
+type: bezirk
+role: bezirk
+code: 309
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

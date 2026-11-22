@@ -1,0 +1,9 @@
+name: Lorüns
+language: de
+label: Lorüns <80114>
+id: 80114
+type: gemeinde
+role: gemeinde
+code: 80114
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6700

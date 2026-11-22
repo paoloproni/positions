@@ -1,0 +1,9 @@
+name: Wolfern
+language: de
+label: Wolfern <41521>
+id: 41521
+type: gemeinde
+role: gemeinde
+code: 41521
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4493

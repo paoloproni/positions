@@ -1,0 +1,9 @@
+name: Pram
+language: de
+label: Pram <40822>
+id: 40822
+type: gemeinde
+role: gemeinde
+code: 40822
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4742

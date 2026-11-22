@@ -1,0 +1,9 @@
+name: Zwischenwasser
+language: de
+label: Zwischenwasser <80424>
+id: 80424
+type: gemeinde
+role: gemeinde
+code: 80424
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6835

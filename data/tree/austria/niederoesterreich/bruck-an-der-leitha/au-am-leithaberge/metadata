@@ -1,0 +1,9 @@
+name: Au am Leithaberge
+language: de
+label: Au am Leithaberge <30701>
+id: 30701
+type: gemeinde
+role: gemeinde
+code: 30701
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2451

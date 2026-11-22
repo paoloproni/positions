@@ -1,0 +1,9 @@
+name: Bad Pirawarth
+language: de
+label: Bad Pirawarth <30805>
+id: 30805
+type: gemeinde
+role: gemeinde
+code: 30805
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2222

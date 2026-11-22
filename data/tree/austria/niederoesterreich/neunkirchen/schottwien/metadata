@@ -1,0 +1,9 @@
+name: Schottwien
+language: de
+label: Schottwien <31833>
+id: 31833
+type: gemeinde
+role: gemeinde
+code: 31833
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2641

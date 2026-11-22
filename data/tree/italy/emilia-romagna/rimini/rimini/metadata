@@ -1,0 +1,7 @@
+name: Rimini
+language: it
+id: 099014
+type: comune
+role: comune
+code: 099014
+source: ISTAT Elenco-comuni-italiani.csv

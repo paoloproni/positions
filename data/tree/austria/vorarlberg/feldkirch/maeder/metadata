@@ -1,0 +1,9 @@
+name: Mäder
+language: de
+label: Mäder <80412>
+id: 80412
+type: gemeinde
+role: gemeinde
+code: 80412
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6841

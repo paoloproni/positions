@@ -1,0 +1,9 @@
+name: Scharnitz
+language: de
+label: Scharnitz <70348>
+id: 70348
+type: gemeinde
+role: gemeinde
+code: 70348
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6108

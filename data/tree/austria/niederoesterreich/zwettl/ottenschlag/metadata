@@ -1,0 +1,9 @@
+name: Ottenschlag
+language: de
+label: Ottenschlag <32518>
+id: 32518
+type: gemeinde
+role: gemeinde
+code: 32518
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3631

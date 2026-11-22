@@ -1,0 +1,9 @@
+name: Lustenau
+language: de
+label: Lustenau <80303>
+id: 80303
+type: gemeinde
+role: gemeinde
+code: 80303
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6890

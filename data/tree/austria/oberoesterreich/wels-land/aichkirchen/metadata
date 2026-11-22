@@ -1,0 +1,9 @@
+name: Aichkirchen
+language: de
+label: Aichkirchen <41801>
+id: 41801
+type: gemeinde
+role: gemeinde
+code: 41801
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4671

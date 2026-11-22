@@ -1,0 +1,9 @@
+name: Kaunertal
+language: de
+label: Kaunertal <70611>
+id: 70611
+type: gemeinde
+role: gemeinde
+code: 70611
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6524

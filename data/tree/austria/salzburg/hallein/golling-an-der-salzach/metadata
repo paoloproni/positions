@@ -1,0 +1,9 @@
+name: Golling an der Salzach
+language: de
+label: Golling an der Salzach <50204>
+id: 50204
+type: gemeinde
+role: gemeinde
+code: 50204
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5440

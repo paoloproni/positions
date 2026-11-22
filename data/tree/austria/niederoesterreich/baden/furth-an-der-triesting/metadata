@@ -1,0 +1,9 @@
+name: Furth an der Triesting
+language: de
+label: Furth an der Triesting <30609>
+id: 30609
+type: gemeinde
+role: gemeinde
+code: 30609
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2564

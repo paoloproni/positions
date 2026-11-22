@@ -1,0 +1,9 @@
+name: Altaussee
+language: de
+label: Altaussee <61204>
+id: 61204
+type: gemeinde
+role: gemeinde
+code: 61204
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8992

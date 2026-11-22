@@ -1,0 +1,14 @@
+name: Wels
+language: de
+label: Wels <40301>
+id: 40301
+type: gemeinde
+role: gemeinde
+code: 40301
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4600
+postal: 4601
+postal: 4603
+postal: 4605
+postal: 4606
+postal: 4623

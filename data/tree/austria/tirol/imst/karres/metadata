@@ -1,0 +1,9 @@
+name: Karres
+language: de
+label: Karres <70206>
+id: 70206
+type: gemeinde
+role: gemeinde
+code: 70206
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6462

@@ -1,0 +1,9 @@
+name: Waidhofen an der Ybbs (Stadt)
+language: de
+name-en: Waidhofen an der Ybbs urban area
+label: Waidhofen an der Ybbs (Stadt) <303>
+id: 303
+type: bezirk
+role: bezirk
+code: 303
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

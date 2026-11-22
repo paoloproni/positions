@@ -1,0 +1,9 @@
+name: Greifenburg
+language: de
+label: Greifenburg <20609>
+id: 20609
+type: gemeinde
+role: gemeinde
+code: 20609
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9761

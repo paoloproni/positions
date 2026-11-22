@@ -1,0 +1,9 @@
+name: Losenstein
+language: de
+label: Losenstein <41509>
+id: 41509
+type: gemeinde
+role: gemeinde
+code: 41509
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4460

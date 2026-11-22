@@ -1,0 +1,9 @@
+name: Sitzenberg-Reidling
+language: de
+label: Sitzenberg-Reidling <32132>
+id: 32132
+type: gemeinde
+role: gemeinde
+code: 32132
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3454

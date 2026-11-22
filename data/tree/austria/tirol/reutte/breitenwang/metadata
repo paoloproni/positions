@@ -1,0 +1,9 @@
+name: Breitenwang
+language: de
+label: Breitenwang <70805>
+id: 70805
+type: gemeinde
+role: gemeinde
+code: 70805
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6600

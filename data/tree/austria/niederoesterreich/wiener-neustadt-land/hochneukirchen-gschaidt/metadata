@@ -1,0 +1,9 @@
+name: Hochneukirchen-Gschaidt
+language: de
+label: Hochneukirchen-Gschaidt <32309>
+id: 32309
+type: gemeinde
+role: gemeinde
+code: 32309
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2852

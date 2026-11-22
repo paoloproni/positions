@@ -1,0 +1,11 @@
+name: Sitzendorf an der Schmida
+language: de
+label: Sitzendorf an der Schmida <31043>
+id: 31043
+type: gemeinde
+role: gemeinde
+code: 31043
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3710
+postal: 3714
+postal: 3721

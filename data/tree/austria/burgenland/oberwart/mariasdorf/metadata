@@ -1,0 +1,9 @@
+name: Mariasdorf
+language: de
+label: Mariasdorf <10911>
+id: 10911
+type: gemeinde
+role: gemeinde
+code: 10911
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7433

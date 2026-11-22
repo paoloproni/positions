@@ -1,0 +1,9 @@
+name: Steyr Land
+language: de
+name-en: Steyr rural area
+label: Steyr Land <415>
+id: 415
+type: bezirk
+role: bezirk
+code: 415
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

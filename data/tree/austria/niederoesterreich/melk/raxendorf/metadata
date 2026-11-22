@@ -1,0 +1,11 @@
+name: Raxendorf
+language: de
+label: Raxendorf <31535>
+id: 31535
+type: gemeinde
+role: gemeinde
+code: 31535
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3650
+postal: 3653
+postal: 3654

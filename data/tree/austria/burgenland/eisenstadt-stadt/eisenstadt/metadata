@@ -1,0 +1,10 @@
+name: Eisenstadt
+language: de
+label: Eisenstadt <10101>
+id: 10101
+type: gemeinde
+role: gemeinde
+code: 10101
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7000
+postal: 7002

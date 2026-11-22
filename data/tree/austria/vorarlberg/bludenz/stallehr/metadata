@@ -1,0 +1,9 @@
+name: Stallehr
+language: de
+label: Stallehr <80125>
+id: 80125
+type: gemeinde
+role: gemeinde
+code: 80125
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6700

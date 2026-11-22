@@ -1,0 +1,11 @@
+name: Oberndorf an der Melk
+language: de
+label: Oberndorf an der Melk <32006>
+id: 32006
+type: gemeinde
+role: gemeinde
+code: 32006
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3241
+postal: 3242
+postal: 3281

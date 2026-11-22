@@ -1,0 +1,9 @@
+name: Weitersfelden
+language: de
+label: Weitersfelden <40625>
+id: 40625
+type: gemeinde
+role: gemeinde
+code: 40625
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4272

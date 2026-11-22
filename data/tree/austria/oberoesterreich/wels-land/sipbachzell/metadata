@@ -1,0 +1,9 @@
+name: Sipbachzell
+language: de
+label: Sipbachzell <41819>
+id: 41819
+type: gemeinde
+role: gemeinde
+code: 41819
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4621

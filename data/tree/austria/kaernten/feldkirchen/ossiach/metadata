@@ -1,0 +1,11 @@
+name: Ossiach
+language: de
+label: Ossiach <21006>
+id: 21006
+type: gemeinde
+role: gemeinde
+code: 21006
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9231
+postal: 9560
+postal: 9570

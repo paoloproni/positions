@@ -1,0 +1,9 @@
+name: Zeltweg
+language: de
+label: Zeltweg <62038>
+id: 62038
+type: gemeinde
+role: gemeinde
+code: 62038
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8740

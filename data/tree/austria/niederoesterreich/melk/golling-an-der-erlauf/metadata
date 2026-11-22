@@ -1,0 +1,9 @@
+name: Golling an der Erlauf
+language: de
+label: Golling an der Erlauf <31509>
+id: 31509
+type: gemeinde
+role: gemeinde
+code: 31509
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3381

@@ -1,0 +1,12 @@
+#!/bin/sh
+# Update with a data file that was already built outside this container
+# (bench.sh builds it into the staging volume mounted on /staging).
+# The update is a copy, a rename and a graceful restart. Prints the time it
+# started (seconds since epoch).
+#   SIZE, DATA_FILE (name in /data/$SIZE), STAGED (path of the prebuilt file)
+set -e
+t0=$(date +%s.%N)
+cp "$STAGED" "/data/$SIZE/$DATA_FILE.new"
+mv -f "/data/$SIZE/$DATA_FILE.new" "/data/$SIZE/$DATA_FILE"
+apache2ctl -k graceful 2>/dev/null
+echo "$t0"

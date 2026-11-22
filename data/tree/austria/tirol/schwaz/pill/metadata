@@ -1,0 +1,9 @@
+name: Pill
+language: de
+label: Pill <70921>
+id: 70921
+type: gemeinde
+role: gemeinde
+code: 70921
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6136

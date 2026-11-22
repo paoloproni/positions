@@ -1,0 +1,9 @@
+name: Rettenegg
+language: de
+label: Rettenegg <61743>
+id: 61743
+type: gemeinde
+role: gemeinde
+code: 61743
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 8674

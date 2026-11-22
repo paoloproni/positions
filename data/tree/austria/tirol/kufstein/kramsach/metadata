@@ -1,0 +1,9 @@
+name: Kramsach
+language: de
+label: Kramsach <70512>
+id: 70512
+type: gemeinde
+role: gemeinde
+code: 70512
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6233

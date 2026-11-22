@@ -1,0 +1,9 @@
+name: Brunnenthal
+language: de
+label: Brunnenthal <41403>
+id: 41403
+type: gemeinde
+role: gemeinde
+code: 41403
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4786

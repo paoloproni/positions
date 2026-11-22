@@ -1,0 +1,9 @@
+name: Hörsching
+language: de
+label: Hörsching <41007>
+id: 41007
+type: gemeinde
+role: gemeinde
+code: 41007
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4063

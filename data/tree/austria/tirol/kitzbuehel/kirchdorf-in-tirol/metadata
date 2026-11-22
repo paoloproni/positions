@@ -1,0 +1,10 @@
+name: Kirchdorf in Tirol
+language: de
+label: Kirchdorf in Tirol <70410>
+id: 70410
+type: gemeinde
+role: gemeinde
+code: 70410
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6382
+postal: 6383

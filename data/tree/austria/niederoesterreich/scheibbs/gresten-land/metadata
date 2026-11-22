@@ -1,0 +1,10 @@
+name: Gresten-Land
+language: de
+label: Gresten-Land <32004>
+id: 32004
+type: gemeinde
+role: gemeinde
+code: 32004
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 3264
+postal: 3341

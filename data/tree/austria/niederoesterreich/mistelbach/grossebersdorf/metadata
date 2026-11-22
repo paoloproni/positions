@@ -1,0 +1,9 @@
+name: Großebersdorf
+language: de
+label: Großebersdorf <31614>
+id: 31614
+type: gemeinde
+role: gemeinde
+code: 31614
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2203

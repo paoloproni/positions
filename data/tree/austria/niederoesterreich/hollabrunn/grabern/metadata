@@ -1,0 +1,10 @@
+name: Grabern
+language: de
+label: Grabern <31009>
+id: 31009
+type: gemeinde
+role: gemeinde
+code: 31009
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2020
+postal: 2042

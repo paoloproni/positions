@@ -1,0 +1,9 @@
+name: Thüringen
+language: de
+label: Thüringen <80126>
+id: 80126
+type: gemeinde
+role: gemeinde
+code: 80126
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6712

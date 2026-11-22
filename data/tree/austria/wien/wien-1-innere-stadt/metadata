@@ -1,0 +1,10 @@
+name: Wien 1.,Innere Stadt
+language: de
+label: Wien 1.,Innere Stadt <90101>
+id: 90101
+type: gemeindebezirk
+role: gemeindebezirk
+code: 90101
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 1010
+postal: 1015

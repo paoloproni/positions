@@ -1,0 +1,9 @@
+name: Hallwang
+language: de
+label: Hallwang <50316>
+id: 50316
+type: gemeinde
+role: gemeinde
+code: 50316
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5300

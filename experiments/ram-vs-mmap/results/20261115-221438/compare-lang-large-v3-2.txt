@@ -1,0 +1,7 @@
+requests: 7257
+servers: positions-exp-oak-msgpack-large-v3 positions-exp-oak-mmap-large-v3 (baseline positions-exp-oak-msgpack-large-v3)
+accept-language: it
+status counts (baseline): 200=7248, 403=2, 404=5, 405=2
+baseline body bytes: 53181603
+baseline sha256 of all responses: de295ee9eed5c12b78948b48ca90125de1acd503538ba03d40a7b408b9dc7baf
+mismatches: 0

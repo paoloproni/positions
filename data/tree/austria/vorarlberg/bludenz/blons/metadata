@@ -1,0 +1,9 @@
+name: Blons
+language: de
+label: Blons <80102>
+id: 80102
+type: gemeinde
+role: gemeinde
+code: 80102
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6723

@@ -1,0 +1,9 @@
+name: Oslip
+language: de
+label: Oslip <10311>
+id: 10311
+type: gemeinde
+role: gemeinde
+code: 10311
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7064

@@ -1,0 +1,9 @@
+name: Markt Allhau
+language: de
+label: Markt Allhau <10912>
+id: 10912
+type: gemeinde
+role: gemeinde
+code: 10912
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7411

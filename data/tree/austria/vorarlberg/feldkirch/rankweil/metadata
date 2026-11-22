@@ -1,0 +1,9 @@
+name: Rankweil
+language: de
+label: Rankweil <80414>
+id: 80414
+type: gemeinde
+role: gemeinde
+code: 80414
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6830

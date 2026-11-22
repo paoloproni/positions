@@ -1,0 +1,9 @@
+name: Hinzenbach
+language: de
+label: Hinzenbach <40507>
+id: 40507
+type: gemeinde
+role: gemeinde
+code: 40507
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4070

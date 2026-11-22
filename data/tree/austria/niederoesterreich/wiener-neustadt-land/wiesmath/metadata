@@ -1,0 +1,10 @@
+name: Wiesmath
+language: de
+label: Wiesmath <32335>
+id: 32335
+type: gemeinde
+role: gemeinde
+code: 32335
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2803
+postal: 2811

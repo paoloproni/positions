@@ -1,0 +1,9 @@
+name: Parbasdorf
+language: de
+label: Parbasdorf <30846>
+id: 30846
+type: gemeinde
+role: gemeinde
+code: 30846
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 2232

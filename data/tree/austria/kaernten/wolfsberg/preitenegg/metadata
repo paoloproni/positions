@@ -1,0 +1,9 @@
+name: Preitenegg
+language: de
+label: Preitenegg <20911>
+id: 20911
+type: gemeinde
+role: gemeinde
+code: 20911
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 9451

@@ -1,0 +1,9 @@
+name: Obertraun
+language: de
+label: Obertraun <40712>
+id: 40712
+type: gemeinde
+role: gemeinde
+code: 40712
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4831

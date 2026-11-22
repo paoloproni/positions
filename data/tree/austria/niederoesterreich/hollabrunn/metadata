@@ -1,0 +1,9 @@
+name: Hollabrunn
+language: de
+name-en: Hollabrunn
+label: Hollabrunn <310>
+id: 310
+type: bezirk
+role: bezirk
+code: 310
+source: OGD_f0743_VZ_HIS_GEM_4_C-GRGEMAKT-0.csv

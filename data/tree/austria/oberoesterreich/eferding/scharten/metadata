@@ -1,0 +1,9 @@
+name: Scharten
+language: de
+label: Scharten <40511>
+id: 40511
+type: gemeinde
+role: gemeinde
+code: 40511
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4612

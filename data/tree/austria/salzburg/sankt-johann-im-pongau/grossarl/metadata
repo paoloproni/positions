@@ -1,0 +1,9 @@
+name: Großarl
+language: de
+label: Großarl <50411>
+id: 50411
+type: gemeinde
+role: gemeinde
+code: 50411
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5611

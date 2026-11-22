@@ -1,0 +1,11 @@
+name: Mittelberg
+language: de
+label: Mittelberg <80228>
+id: 80228
+type: gemeinde
+role: gemeinde
+code: 80228
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6991
+postal: 6992
+postal: 6993

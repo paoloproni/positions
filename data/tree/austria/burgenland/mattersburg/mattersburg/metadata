@@ -1,0 +1,9 @@
+name: Mattersburg
+language: de
+label: Mattersburg <10606>
+id: 10606
+type: gemeinde
+role: gemeinde
+code: 10606
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 7210

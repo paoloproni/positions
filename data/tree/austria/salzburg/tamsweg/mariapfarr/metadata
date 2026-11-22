@@ -1,0 +1,9 @@
+name: Mariapfarr
+language: de
+label: Mariapfarr <50503>
+id: 50503
+type: gemeinde
+role: gemeinde
+code: 50503
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 5571

@@ -1,0 +1,9 @@
+name: Unterperfuss
+language: de
+label: Unterperfuss <70361>
+id: 70361
+type: gemeinde
+role: gemeinde
+code: 70361
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6178

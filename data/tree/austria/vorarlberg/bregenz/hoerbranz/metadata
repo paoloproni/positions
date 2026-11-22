@@ -1,0 +1,9 @@
+name: Hörbranz
+language: de
+label: Hörbranz <80218>
+id: 80218
+type: gemeinde
+role: gemeinde
+code: 80218
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6912

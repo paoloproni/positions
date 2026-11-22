@@ -1,0 +1,9 @@
+name: Forchach
+language: de
+label: Forchach <70810>
+id: 70810
+type: gemeinde
+role: gemeinde
+code: 70810
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6670

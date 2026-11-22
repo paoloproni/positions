@@ -1,0 +1,9 @@
+name: Pfafflar
+language: de
+label: Pfafflar <70825>
+id: 70825
+type: gemeinde
+role: gemeinde
+code: 70825
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6647

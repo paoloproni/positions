@@ -1,0 +1,14 @@
+name: Linz
+language: de
+label: Linz <40101>
+id: 40101
+type: gemeinde
+role: gemeinde
+code: 40101
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 4020
+postal: 4027
+postal: 4030
+postal: 4032
+postal: 4036
+postal: 4040

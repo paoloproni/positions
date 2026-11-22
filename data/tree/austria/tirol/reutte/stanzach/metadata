@@ -1,0 +1,9 @@
+name: Stanzach
+language: de
+label: Stanzach <70830>
+id: 70830
+type: gemeinde
+role: gemeinde
+code: 70830
+source: OGD_bevstandjbab2002_BevStand_2026_C-GRGEMAKT-0.csv
+postal: 6642
